@@ -69,7 +69,9 @@ $failures = [System.Collections.Generic.List[string]]::new()
 foreach ($entry in $mapping) {
   $cardNumber = '{0:D3}' -f $entry.card
   $dexNumber = '{0:D4}' -f $entry.dex
-  $targetPath = Join-Path $imageDir "$cardNumber.png"
+  # Existing 053.png is a duplicate Magikarp image; keep Magnemite separate.
+  $fileName = if ($entry.card -eq 53) { '053-magnemite.png' } else { "$cardNumber.png" }
+  $targetPath = Join-Path $imageDir $fileName
   if (Test-Path -LiteralPath $targetPath) {
     $skipped += 1
     continue

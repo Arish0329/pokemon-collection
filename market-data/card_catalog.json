@@ -53,7 +53,7 @@
     {"cardNo":50,"pokedexNo":92,"key":"gastly","zh":"鬼斯","en":"Gastly","icon":"images/050.png"},
     {"cardNo":51,"pokedexNo":109,"key":"koffing","zh":"瓦斯彈","en":"Koffing","icon":"images/051.png"},
     {"cardNo":52,"pokedexNo":66,"key":"machop","zh":"腕力","en":"Machop","icon":"images/052.png"},
-    {"cardNo":53,"pokedexNo":81,"key":"magnemite","zh":"小磁怪","en":"Magnemite","icon":"images/card-placeholder.svg"},
+    {"cardNo":53,"pokedexNo":81,"key":"magnemite","zh":"小磁怪","en":"Magnemite","icon":"images/053-magnemite.png"},
     {"cardNo":54,"pokedexNo":11,"key":"metapod","zh":"鐵甲蛹","en":"Metapod","icon":"images/054.png"},
     {"cardNo":55,"pokedexNo":32,"key":"nidoran_male","zh":"尼多朗","en":"Nidoran♂","icon":"images/055.png"},
     {"cardNo":56,"pokedexNo":95,"key":"onix","zh":"大岩蛇","en":"Onix","icon":"images/056.png"},
