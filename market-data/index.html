@@ -1587,14 +1587,14 @@ const comboList    = document.getElementById('comboList');
 
 // 依圖鑑編號（dex）由小到大排序，無編號者排最後
 let sortedPokes = Object.entries(pokemonDB)
-  .sort((a, b) => (a[1].dex ?? 999) - (b[1].dex ?? 999));
+  .sort((a, b) => (a[1].cardNo ?? a[1].dex ?? 999) - (b[1].cardNo ?? b[1].dex ?? 999));
 const padDex = n => String(n ?? '').padStart(3, '0');
 
 // 建立／過濾選項清單
 function buildOptions(filter = '') {
   const f = filter.trim().toLowerCase();
   const matches = sortedPokes.filter(([key, p]) =>
-    !f || padDex(p.dex).includes(f) || String(p.dex).includes(f)
+    !f || padDex(p.cardNo ?? p.dex).includes(f) || String(p.cardNo ?? p.dex).includes(f)
        || p.zh.toLowerCase().includes(f) || p.en.toLowerCase().includes(f)
   );
   comboList.innerHTML = '';
@@ -1612,7 +1612,7 @@ function buildOptions(filter = '') {
     opt.style.setProperty('--opt-glow', p.glow);
     opt.innerHTML = `
       <img class="poke-combo-option-icon" src="${p.icon}" alt="">
-      <span class="poke-combo-option-dex">${padDex(p.dex)}</span>
+      <span class="poke-combo-option-dex">${padDex(p.cardNo ?? p.dex)}</span>
       <span class="poke-combo-option-zh">${p.zh}</span>
       <span class="poke-combo-option-en">${p.en}</span>
       <span class="poke-combo-option-count">${p.records.length} 筆</span>
@@ -1629,7 +1629,7 @@ function updateTrigger(key) {
   comboTrigger.style.setProperty('--tab-glow', p.glow);
   document.getElementById('triggerIcon').src  = p.icon;
   document.getElementById('triggerIcon').alt  = p.zh;
-  document.getElementById('triggerDex').textContent   = padDex(p.dex);
+  document.getElementById('triggerDex').textContent   = padDex(p.cardNo ?? p.dex);
   document.getElementById('triggerName').textContent  = p.zh;
   document.getElementById('triggerEn').textContent    = p.en;
   document.getElementById('triggerCount').textContent = p.records.length + ' 筆';
@@ -2011,9 +2011,26 @@ async function loadMergedMarketData() {
     if (!res.ok) return;
     const payload = await res.json();
     if (!payload.cards) return;
-    pokemonDB = payload.cards;
+    pokemonDB = { ...payload.cards };
+    try {
+      const catalogRes = await fetch(`card_catalog.json?t=${Date.now()}`);
+      if (catalogRes.ok) {
+        const catalog = await catalogRes.json();
+        for (const card of catalog.cards || []) {
+          const existing = pokemonDB[card.key] || {};
+          pokemonDB[card.key] = {
+            ...existing,
+            ...card,
+            dex: card.cardNo,
+            accent: existing.accent || '#c9a227',
+            glow: existing.glow || 'rgba(201,162,39,0.12)',
+            records: existing.records || []
+          };
+        }
+      }
+    } catch (_) {}
     sortedPokes = Object.entries(pokemonDB)
-      .sort((a, b) => (a[1].dex ?? 999) - (b[1].dex ?? 999));
+      .sort((a, b) => (a[1].cardNo ?? a[1].dex ?? 999) - (b[1].cardNo ?? b[1].dex ?? 999));
     currentPokeKey = pokemonDB.charizard ? 'charizard' : Object.keys(pokemonDB)[0];
     buildOptions();
     updateTrigger(currentPokeKey);
