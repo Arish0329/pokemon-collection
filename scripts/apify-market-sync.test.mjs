@@ -36,6 +36,18 @@ test('normalizes only validated USD Chinese 2000 first-edition sales', () => {
   assert.equal(normalizeSale({ ...sale, currency: 'AUD' }, cards, new Map()).skip, 'non_usd');
 });
 
+test('excludes Altered Authentic slabs and CGC AA grades', () => {
+  const baseSale = {
+    title: '2000 Pokemon Chinese Base Set 1st Edition Charizard CGC 9',
+    currency: 'USD', soldPrice: 100, marketplace: 'ebay', itemId: 'altered-1',
+    soldAt: '2026-11-23T10:00:00Z',
+  };
+  const fx = new Map([['2026-11-23', { date: '2026-11-20', rate: 32.5 }]]);
+  assert.equal(normalizeSale({ ...baseSale, title: `${baseSale.title} ALTERED AUTH` }, cards, fx).skip, 'altered_authentic');
+  assert.equal(normalizeSale({ ...baseSale, grade: 'AA', gradingCompany: 'CGC' }, cards, fx).skip, 'altered_authentic');
+  assert.equal(normalizeSale({ ...baseSale, gradeLabel: 'Authentic Altered' }, cards, fx).skip, 'altered_authentic');
+});
+
 test('round-trips CSV values containing commas and quotes', () => {
   const columns = ['title', 'value'];
   const text = stringifyCsv(columns, [['Card, PSA "9"', 123]]);

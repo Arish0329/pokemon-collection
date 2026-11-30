@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-11-23T00:00:00.000Z",
-  "recordCount": 1032,
+  "recordCount": 1033,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -5918,6 +5918,24 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-29",
+          "psa": 9,
+          "usd": 27600,
+          "twd": 909034,
+          "company": "PSA",
+          "source": "Fanatics",
+          "url": "",
+          "listed": 27600,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 34,
+          "buyersPremiumIncluded": true,
+          "lotId": "WA254 Lot 13965",
+          "rateBasis": "CBC USD/TWD interbank close 2026-11-20 (latest available before sale)",
+          "fxDate": "2026-11-20",
+          "fxRate": 32.936
+        },
         {
           "date": "2026-11-23",
           "psa": 9,

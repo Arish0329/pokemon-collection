@@ -81,6 +81,17 @@ export function parseGrade(title) {
   return null;
 }
 
+function isAlteredAuthentic(sale) {
+  const labels = [sale.title, sale.grade, sale.gradeText, sale.gradeLabel, sale.condition, sale.certification, sale.slabLabel]
+    .filter((value) => value != null)
+    .map(String);
+  if (labels.some((value) => /\baltered[\s/-]*auth(?:entic)?\b|\bauth(?:entic)?[\s/-]*altered\b/i.test(value))) return true;
+
+  const grader = String(sale.gradingCompany ?? sale.grader ?? sale.company ?? '').trim().toUpperCase();
+  return grader === 'CGC' && [sale.grade, sale.gradeText, sale.gradeLabel]
+    .some((value) => String(value ?? '').trim().toUpperCase() === 'AA');
+}
+
 export function canonicalListingKey(sale) {
   const marketplace = String(sale.marketplace ?? '').toLowerCase();
   const itemId = String(sale.itemId ?? '').trim();
@@ -123,6 +134,7 @@ function existingIndex(data, csvRows, csvColumns) {
 }
 
 export function normalizeSale(sale, cards, fxRates) {
+  if (sale && isAlteredAuthentic(sale)) return { skip: 'altered_authentic' };
   if (!sale || String(sale.currency).toUpperCase() !== 'USD') return { skip: 'non_usd' };
   const title = String(sale.title ?? '').trim();
   if (!title || !/\b(chinese|china)\b|中文|中國|中国/i.test(title)) return { skip: 'not_chinese_title' };
