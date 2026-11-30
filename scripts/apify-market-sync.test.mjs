@@ -1,0 +1,47 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { canonicalListingKey, matchCard, normalizeSale, parseCsv, parseGrade, stringifyCsv } from './apify-market-sync.mjs';
+
+const cards = {
+  charizard: { en: 'Charizard', zh: '噴火龍' },
+  mew: { en: 'Mew', zh: '夢幻' },
+  mew_ex: { en: 'Mew EX', zh: '夢幻EX' },
+};
+
+test('matches English and Chinese card names, preferring the specific name', () => {
+  assert.equal(matchCard('2000 Pokemon Chinese Base Set Mew EX PSA 9 1st Edition', cards), 'mew_ex');
+  assert.equal(matchCard('中國寶可夢噴火龍 PSA 9 一版', cards), 'charizard');
+  assert.equal(matchCard('2000 Pokemon Chinese Charizard PSA 9 1st Edition', cards), 'charizard');
+});
+
+test('parses graders whether the grade comes before or after the company', () => {
+  assert.deepEqual(parseGrade('Chinese Charizard CGC 8.5 1st Edition'), { company: 'CGC', grade: 8.5 });
+  assert.deepEqual(parseGrade('Charizard 9 PSA Chinese 1st Edition'), { company: 'PSA', grade: 9 });
+  assert.deepEqual(parseGrade('Chinese Charizard Raw card 1st Edition'), { company: 'RAW', grade: 'RAW' });
+  assert.equal(parseGrade('Chinese Charizard 1st Edition'), null);
+});
+
+test('normalizes only validated USD Chinese 2000 first-edition sales', () => {
+  const sale = {
+    title: '2000 Pokemon Chinese Base Set 1st Edition Charizard PSA 9',
+    currency: 'USD', soldPrice: 260.45, originalPrice: 300, marketplace: 'ebay',
+    itemId: '12345', sourceId: 'EBAY-v1|12345|0', soldAt: '2026-11-23T10:00:00Z',
+    saleType: 'bestOfferAccepted', url: 'https://www.ebay.com/itm/12345',
+  };
+  const result = normalizeSale(sale, cards, new Map([['2026-11-23', { date: '2026-11-20', rate: 32.5 }]]));
+  assert.equal(result.cardKey, 'charizard');
+  assert.equal(result.record.twd, 8465);
+  assert.equal(result.record.listed, 300);
+  assert.equal(result.identity, 'listing:ebay:12345');
+  assert.equal(normalizeSale({ ...sale, currency: 'AUD' }, cards, new Map()).skip, 'non_usd');
+});
+
+test('round-trips CSV values containing commas and quotes', () => {
+  const columns = ['title', 'value'];
+  const text = stringifyCsv(columns, [['Card, PSA "9"', 123]]);
+  assert.deepEqual(parseCsv(text), { columns, rows: [['Card, PSA "9"', '123']] });
+});
+
+test('uses marketplace item IDs as stable duplicate identities', () => {
+  assert.equal(canonicalListingKey({ marketplace: 'ebay', itemId: '123' }), 'listing:ebay:123');
+});

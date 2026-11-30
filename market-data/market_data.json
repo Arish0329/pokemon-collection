@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-11-23T00:00:00.000Z",
-  "recordCount": 1031,
+  "recordCount": 1032,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -9493,6 +9493,18 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-29",
+          "psa": 8.5,
+          "usd": 276,
+          "twd": 9090,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 276,
+          "saleType": "Auction",
+          "origin": "user_screenshot"
+        },
         {
           "date": "2026-10-13",
           "psa": 7,
