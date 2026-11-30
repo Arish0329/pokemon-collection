@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_PATH = path.join(ROOT, 'market-data', 'market_data.json');
 const CSV_PATH = path.join(ROOT, 'market-data', 'price_history.csv');
+const CATALOG_PATH = path.join(ROOT, 'market-data', 'card_catalog.json');
+const REVIEW_PATH = path.join(ROOT, 'market-data', 'apify_review_queue.csv');
 const ACTOR_ID = 'phantom_coder~130point-sold-comps-scraper';
 const QUERY = 'CHINESE 2000 1ST';
 const MAX_RESULTS = 200;
@@ -16,6 +18,11 @@ const CSV_COLUMNS = [
   'listed_price_usd', 'actual_price_usd', 'original_price_display', 'sale_type',
   'owned', 'url', 'source_url', 'data_origin', 'reconciled_from', 'rate_basis',
 ];
+const REVIEW_COLUMNS = [
+  'review_key', 'run_id', 'skip_reason', 'title', 'marketplace', 'item_id',
+  'source_id', 'sold_at', 'sold_price', 'currency', 'original_price', 'sale_type', 'url',
+];
+const REVIEW_SKIP_REASONS = new Set(['unmatched_card', 'unparsed_grade', 'invalid_sale', 'missing_fx']);
 
 export function parseCsv(text) {
   const rows = [];
@@ -65,6 +72,23 @@ export function matchCard(title, cards) {
   return candidates[0]?.key ?? null;
 }
 
+export function mergeCatalogCards(cards, catalogCards) {
+  const merged = { ...cards };
+  for (const card of catalogCards) {
+    const { key, ...metadata } = card;
+    const existing = merged[key] || {};
+    merged[key] = {
+      ...existing,
+      ...metadata,
+      dex: card.cardNo,
+      accent: existing.accent || '#c9a227',
+      glow: existing.glow || 'rgba(201,162,39,0.12)',
+      records: existing.records || [],
+    };
+  }
+  return merged;
+}
+
 export function parseGrade(title) {
   const normalized = title.replace(/\bbeckett\b/gi, 'BGS');
   const grader = '(PSA|CGC|BGS|SGC)';
@@ -100,6 +124,27 @@ export function canonicalListingKey(sale) {
   if (url) return `url:${url.toLowerCase()}`;
   if (sale.sourceId) return `source:${sale.sourceId}`;
   return null;
+}
+
+function reviewCsvRecord(sale, runId, reason) {
+  const title = String(sale.title ?? '').trim();
+  const identity = canonicalListingKey(sale)
+    || `fallback:${title.toLowerCase()}|${String(sale.soldAt ?? '')}|${String(sale.soldPrice ?? '')}`;
+  return {
+    review_key: identity,
+    run_id: runId,
+    skip_reason: reason,
+    title,
+    marketplace: sale.marketplace ?? '',
+    item_id: sale.itemId ?? '',
+    source_id: sale.sourceId ?? '',
+    sold_at: sale.soldAt ?? '',
+    sold_price: sale.soldPrice ?? '',
+    currency: sale.currency ?? '',
+    original_price: sale.originalPrice ?? '',
+    sale_type: sale.saleType ?? '',
+    url: sale.url ?? '',
+  };
 }
 
 const marketplaceNames = {
@@ -172,7 +217,7 @@ export function normalizeSale(sale, cards, fxRates) {
     currency: 'USD',
     fxRate: fx.rate,
     fxDate: fx.date,
-    rateBasis: 'Frankfurter ECB reference rate, USD/TWD',
+    rateBasis: 'Frankfurter blended reference rate, USD/TWD',
   };
   return { cardKey, record, identity: canonicalListingKey(sale) };
 }
@@ -242,7 +287,7 @@ async function fetchFxRates(sales) {
   const from = new Date(Date.parse(`${dates[0]}T00:00:00Z`) - 7 * 86_400_000).toISOString().slice(0, 10);
   const to = new Date().toISOString().slice(0, 10);
   const url = new URL('https://api.frankfurter.dev/v2/rates');
-  url.search = new URLSearchParams({ from, to, base: 'USD', quotes: 'TWD', providers: 'ecb' });
+  url.search = new URLSearchParams({ from, to, base: 'USD', quotes: 'TWD' });
   const response = await fetch(url, { headers: { accept: 'application/json' } });
   if (!response.ok) throw new Error(`FX reference service returned HTTP ${response.status}`);
   const payload = await response.json();
@@ -317,6 +362,8 @@ export async function sync({ token = process.env.APIFY_API_TOKEN, force = proces
     console.log('Skipping: last successful sync was less than 72 hours ago.');
     return { skipped: true };
   }
+  const catalog = JSON.parse(await fs.readFile(CATALOG_PATH, 'utf8'));
+  data.cards = mergeCatalogCards(data.cards, catalog.cards || []);
   const seedRunId = process.env.APIFY_SEED_RUN_ID;
   const result = !data.apifySync?.lastSuccessfulAt && seedRunId
     ? await fetchExistingRun(token, seedRunId)
@@ -324,13 +371,31 @@ export async function sync({ token = process.env.APIFY_API_TOKEN, force = proces
   const { runId, sales } = result;
   const fxRates = await fetchFxRates(sales);
   const { columns, rows: csvRows } = parseCsv(await fs.readFile(CSV_PATH, 'utf8'));
+  let reviewRows = [];
+  try {
+    reviewRows = parseCsv(await fs.readFile(REVIEW_PATH, 'utf8')).rows;
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+  const reviewIndexes = Object.fromEntries(REVIEW_COLUMNS.map((name, i) => [name, i]));
+  const reviewKeys = new Set(reviewRows.map((row) => row[reviewIndexes.review_key]).filter(Boolean));
   const indexes = existingIndex(data, csvRows, columns);
   let inserted = 0;
   const skipped = {};
   const additions = [];
   for (const sale of sales) {
     const normalized = normalizeSale(sale, data.cards, fxRates);
-    if (normalized.skip) { skipped[normalized.skip] = (skipped[normalized.skip] || 0) + 1; continue; }
+    if (normalized.skip) {
+      skipped[normalized.skip] = (skipped[normalized.skip] || 0) + 1;
+      if (REVIEW_SKIP_REASONS.has(normalized.skip)) {
+        const review = reviewCsvRecord(sale, runId, normalized.skip);
+        if (!reviewKeys.has(review.review_key)) {
+          reviewRows.push(REVIEW_COLUMNS.map((column) => review[column] ?? ''));
+          reviewKeys.add(review.review_key);
+        }
+      }
+      continue;
+    }
     const { cardKey, record, identity } = normalized;
     const key = makeLegacyTuple(cardKey, record);
     if ((identity && indexes.ids.has(identity)) || indexes.legacy.has(key)
@@ -359,6 +424,7 @@ export async function sync({ token = process.env.APIFY_API_TOKEN, force = proces
   };
   await fs.writeFile(DATA_PATH, `${JSON.stringify(data, null, 2)}\n`, 'utf8');
   await fs.writeFile(CSV_PATH, stringifyCsv(columns, [...csvRows, ...additions]), 'utf8');
+  await fs.writeFile(REVIEW_PATH, stringifyCsv(REVIEW_COLUMNS, reviewRows), 'utf8');
   console.log(JSON.stringify({ runId, received: sales.length, inserted, skipped, recordCount: data.recordCount }, null, 2));
   return { runId, received: sales.length, inserted, skipped };
 }

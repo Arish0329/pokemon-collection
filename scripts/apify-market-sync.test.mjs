@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { canonicalListingKey, matchCard, normalizeSale, parseCsv, parseGrade, stringifyCsv } from './apify-market-sync.mjs';
+import { canonicalListingKey, matchCard, mergeCatalogCards, normalizeSale, parseCsv, parseGrade, stringifyCsv } from './apify-market-sync.mjs';
 
 const cards = {
   charizard: { en: 'Charizard', zh: '噴火龍' },
@@ -12,6 +12,20 @@ test('matches English and Chinese card names, preferring the specific name', () 
   assert.equal(matchCard('2000 Pokemon Chinese Base Set Mew EX PSA 9 1st Edition', cards), 'mew_ex');
   assert.equal(matchCard('中國寶可夢噴火龍 PSA 9 一版', cards), 'charizard');
   assert.equal(matchCard('2000 Pokemon Chinese Charizard PSA 9 1st Edition', cards), 'charizard');
+});
+
+test('merges the card catalog without replacing existing sale history', () => {
+  const history = [{ date: '2026-01-01', usd: 123 }];
+  const merged = mergeCatalogCards({ charizard: { en: 'Charizard', records: history, accent: '#ff0000' } }, [
+    { key: 'charizard', cardNo: 4, pokedexNo: 6, en: 'Charizard', zh: '噴火龍', icon: 'images/004.png' },
+    { key: 'magnemite', cardNo: 53, pokedexNo: 81, en: 'Magnemite', zh: '小磁怪', icon: 'images/053-magnemite.png' },
+  ]);
+  assert.equal(merged.charizard.cardNo, 4);
+  assert.equal(merged.charizard.dex, 4);
+  assert.equal(merged.charizard.accent, '#ff0000');
+  assert.deepEqual(merged.charizard.records, history);
+  assert.equal(merged.magnemite.cardNo, 53);
+  assert.deepEqual(merged.magnemite.records, []);
 });
 
 test('parses graders whether the grade comes before or after the company', () => {

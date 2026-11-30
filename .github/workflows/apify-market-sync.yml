@@ -1,6 +1,12 @@
 name: Sync 130point sold comps
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/apify-market-sync.yml'
+      - 'scripts/apify-market-sync.mjs'
+      - 'market-data/card_catalog.json'
   schedule:
     # Check daily; the script only runs the paid Actor when 72 hours have passed.
     - cron: '17 2 * * *'
@@ -38,18 +44,18 @@ jobs:
       - name: Run Apify sync
         env:
           APIFY_API_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
-          APIFY_SEED_RUN_ID: lEcXNQ923BV8BO1SH
+          APIFY_SEED_RUN_ID: 1EcXNQ923BV8BO1SH
           FORCE_SYNC: ${{ inputs.force }}
         run: node scripts/apify-market-sync.mjs
 
       - name: Commit updated market data
         run: |
-          if git diff --quiet -- market-data/market_data.json market-data/price_history.csv; then
+          git add -- market-data/market_data.json market-data/price_history.csv market-data/apify_review_queue.csv
+          if git diff --cached --quiet; then
             echo "No market data changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add market-data/market_data.json market-data/price_history.csv
           git commit -m "chore: sync 130point sold comps"
           git push origin HEAD:main
