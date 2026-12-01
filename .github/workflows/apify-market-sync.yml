@@ -44,6 +44,7 @@ jobs:
       - name: Run Apify sync
         env:
           APIFY_API_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
+          APIFY_SEED_DATASET_ID: eK1jWYLU5Ouuhwmcw
           APIFY_SEED_RUN_ID: 1EcXNQ923BV8BO1SH
           FORCE_SYNC: ${{ inputs.force }}
         run: node scripts/apify-market-sync.mjs

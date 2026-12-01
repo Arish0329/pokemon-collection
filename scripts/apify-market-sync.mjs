@@ -327,7 +327,7 @@ async function runActor(token) {
   return { runId: run.id, sales: await fetchDataset(token, run.defaultDatasetId) };
 }
 
-async function fetchDataset(token, datasetId) {
+export async function fetchDataset(token, datasetId) {
   const datasetUrl = new URL(`https://api.apify.com/v2/datasets/${datasetId}/items`);
   datasetUrl.searchParams.set('token', token);
   datasetUrl.searchParams.set('format', 'json');
@@ -337,16 +337,6 @@ async function fetchDataset(token, datasetId) {
   const sales = await datasetResponse.json();
   if (!Array.isArray(sales)) throw new Error('Apify dataset response was not a JSON array');
   return sales;
-}
-
-async function fetchExistingRun(token, runId) {
-  const runUrl = new URL(`https://api.apify.com/v2/actor-runs/${encodeURIComponent(runId)}`);
-  runUrl.searchParams.set('token', token);
-  const response = await fetch(runUrl, { headers: { accept: 'application/json' }, signal: AbortSignal.timeout(30_000) });
-  if (!response.ok) throw new Error(`Could not read the initial Apify run (HTTP ${response.status})`);
-  const { data: run } = await response.json();
-  if (run?.status !== 'SUCCEEDED' || !run.defaultDatasetId) throw new Error('The initial Apify run is not successful or has no dataset');
-  return { runId: run.id, sales: await fetchDataset(token, run.defaultDatasetId) };
 }
 
 function shouldSkip(data, force) {
@@ -364,9 +354,10 @@ export async function sync({ token = process.env.APIFY_API_TOKEN, force = proces
   }
   const catalog = JSON.parse(await fs.readFile(CATALOG_PATH, 'utf8'));
   data.cards = mergeCatalogCards(data.cards, catalog.cards || []);
+  const seedDatasetId = process.env.APIFY_SEED_DATASET_ID;
   const seedRunId = process.env.APIFY_SEED_RUN_ID;
-  const result = !data.apifySync?.lastSuccessfulAt && seedRunId
-    ? await fetchExistingRun(token, seedRunId)
+  const result = !data.apifySync?.lastSuccessfulAt && seedDatasetId
+    ? { runId: seedRunId || seedDatasetId, sales: await fetchDataset(token, seedDatasetId) }
     : await runActor(token);
   const { runId, sales } = result;
   const fxRates = await fetchFxRates(sales);

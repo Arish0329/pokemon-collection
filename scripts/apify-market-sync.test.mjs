@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { canonicalListingKey, matchCard, mergeCatalogCards, normalizeSale, parseCsv, parseGrade, stringifyCsv } from './apify-market-sync.mjs';
+import { canonicalListingKey, fetchDataset, matchCard, mergeCatalogCards, normalizeSale, parseCsv, parseGrade, stringifyCsv } from './apify-market-sync.mjs';
 
 const cards = {
   charizard: { en: 'Charizard', zh: '噴火龍' },
@@ -70,4 +70,22 @@ test('round-trips CSV values containing commas and quotes', () => {
 
 test('uses marketplace item IDs as stable duplicate identities', () => {
   assert.equal(canonicalListingKey({ marketplace: 'ebay', itemId: '123' }), 'listing:ebay:123');
+});
+
+test('reads the existing seed dataset directly without looking up its run', async () => {
+  const originalFetch = globalThis.fetch;
+  let requestedUrl;
+  globalThis.fetch = async (url) => {
+    requestedUrl = new URL(url);
+    return new Response(JSON.stringify([{ itemId: '123' }]), { status: 200 });
+  };
+  try {
+    const items = await fetchDataset('test-token', 'seed-dataset-123');
+    assert.deepEqual(items, [{ itemId: '123' }]);
+    assert.equal(requestedUrl.pathname, '/v2/datasets/seed-dataset-123/items');
+    assert.equal(requestedUrl.searchParams.get('format'), 'json');
+    assert.equal(requestedUrl.searchParams.get('token'), 'test-token');
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
 });
