@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-23T00:00:00.000Z",
-  "recordCount": 1033,
+  "generatedAt": "2026-12-01T01:05:50.807Z",
+  "recordCount": 1084,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -21,6 +21,27 @@
           "listed": 305,
           "saleType": "Auction",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-10-02",
+          "psa": 8,
+          "usd": 405,
+          "twd": 12920,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407246570727",
+          "listed": 405,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407246570727",
+          "sourceId": "EBAY-v1|407246570727|0",
+          "title": "2000 POKEMON CHINESE #17 BEEDRILL 1ST EDITION PSA8",
+          "bids": 37,
+          "currency": "USD",
+          "fxRate": 31.901,
+          "fxDate": "2026-10-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-10-01",
@@ -58,13 +79,15 @@
           "saleType": "Auction",
           "origin": "user_screenshot"
         }
-      ]
+      ],
+      "cardNo": 17,
+      "pokedexNo": 15
     },
     "dragonair": {
       "zh": "哈克龍",
       "en": "Dragonair",
       "dex": 18,
-      "icon": "images/18.png",
+      "icon": "images/018.png",
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
@@ -164,13 +187,15 @@
           "saleType": "Auction",
           "origin": "user_screenshot"
         }
-      ]
+      ],
+      "cardNo": 18,
+      "pokedexNo": 148
     },
     "dugtrio": {
       "zh": "三地鼠",
       "en": "Dugtrio",
       "dex": 19,
-      "icon": "images/19.png",
+      "icon": "images/019.png",
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
@@ -282,13 +307,15 @@
           "saleType": "Auction",
           "origin": "user_screenshot"
         }
-      ]
+      ],
+      "cardNo": 19,
+      "pokedexNo": 51
     },
     "electabuzz": {
       "zh": "電擊獸",
       "en": "Electabuzz",
       "dex": 20,
-      "icon": "images/20.png",
+      "icon": "images/020.png",
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
@@ -352,13 +379,15 @@
           "saleType": "Auction",
           "origin": "user_screenshot"
         }
-      ]
+      ],
+      "cardNo": 20,
+      "pokedexNo": 125
     },
     "electrode": {
       "zh": "頑皮雷彈",
       "en": "Electrode",
       "dex": 21,
-      "icon": "images/21.png",
+      "icon": "images/021.png",
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
@@ -446,13 +475,15 @@
           "saleType": "Auction",
           "origin": "user_screenshot"
         }
-      ]
+      ],
+      "cardNo": 21,
+      "pokedexNo": 101
     },
     "pidgeotto": {
       "zh": "比比鳥",
       "en": "Pidgeotto",
       "dex": 22,
-      "icon": "images/22.png",
+      "icon": "images/022.png",
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
@@ -516,7 +547,9 @@
           "saleType": "Auction",
           "origin": "user_screenshot"
         }
-      ]
+      ],
+      "cardNo": 22,
+      "pokedexNo": 17
     },
     "arcanine": {
       "zh": "風速狗",
@@ -526,6 +559,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-27",
+          "psa": 9,
+          "usd": 375,
+          "twd": 12367,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/117458098357",
+          "listed": 500,
+          "saleType": "Best Offer Accepted",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "117458098357",
+          "sourceId": "EBAY-v1|117458098357|0",
+          "title": "2000 POKEMON CHINESE 1ST EDITION #23 ARCANINE PSA 9",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.978,
+          "fxDate": "2026-11-27",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-11-17",
           "psa": 8,
@@ -598,7 +652,9 @@
           "saleType": "Auction",
           "origin": "user_screenshot"
         }
-      ]
+      ],
+      "cardNo": 23,
+      "pokedexNo": 59
     },
     "ninetales": {
       "zh": "九尾",
@@ -608,6 +664,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-09",
+          "psa": 9,
+          "usd": 2070,
+          "twd": 67942,
+          "company": "PSA",
+          "source": "Fanatics",
+          "url": "https://www.fanaticscollect.com/weekly/9fdac284-d872-11f1-bb74-0a58a9feac02",
+          "listed": 2070,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "fanatics",
+          "itemId": "6837775",
+          "sourceId": "FTCS-6837775",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition Holo Ninetales #12 PSA 9 MINT",
+          "bids": 15,
+          "currency": "USD",
+          "fxRate": 32.822,
+          "fxDate": "2026-11-09",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-11-08",
           "psa": 9,
@@ -980,13 +1057,15 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 12,
+      "pokedexNo": 38
     },
     "magikarp": {
       "zh": "鯉魚王",
       "en": "Magikarp",
-      "dex": 53,
-      "icon": "images/053.png",
+      "dex": 35,
+      "icon": "images/035.png",
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
@@ -1015,18 +1094,6 @@
           "origin": "user_screenshot"
         },
         {
-          "date": "2026-10-22",
-          "psa": "RAW",
-          "usd": 132.5,
-          "twd": 4307,
-          "company": "RAW",
-          "source": "eBay",
-          "url": "",
-          "listed": 132.5,
-          "saleType": "Auction",
-          "origin": "user_screenshot"
-        },
-        {
           "date": "2026-10-24",
           "psa": 10,
           "usd": 399,
@@ -1037,6 +1104,18 @@
           "url": "",
           "listed": 399,
           "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-22",
+          "psa": "RAW",
+          "usd": 132.5,
+          "twd": 4307,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 132.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot"
         },
         {
           "date": "2026-10-07",
@@ -1254,7 +1333,9 @@
           "saleType": "",
           "origin": "price_history.csv"
         }
-      ]
+      ],
+      "cardNo": 35,
+      "pokedexNo": 129
     },
     "pikachu_jungle": {
       "zh": "2000叢林皮卡丘",
@@ -1266,27 +1347,51 @@
       "series": "Jungle Pikachu",
       "records": [
         {
-          "date": "2026-10-06",
+          "date": "2026-10-18",
           "psa": 9,
-          "usd": 225,
+          "usd": 134,
           "company": "PSA",
           "source": "eBay",
           "saleType": "Auction",
-          "twd": 7267,
+          "twd": 4328,
           "url": "",
-          "listed": 225,
+          "listed": 134,
           "origin": "user_provided"
         },
         {
-          "date": "2026-10-07",
-          "psa": 8,
-          "usd": 46,
+          "date": "2026-10-18",
+          "psa": 10,
+          "usd": 204,
+          "company": "CGC",
+          "source": "Fanatics",
+          "saleType": "Auction",
+          "twd": 6589,
+          "url": "",
+          "listed": 204,
+          "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-15",
+          "psa": 2,
+          "usd": 45,
           "company": "PSA",
           "source": "eBay",
-          "saleType": "Auction",
-          "twd": 1486,
+          "saleType": "Best Offer",
+          "twd": 1453,
           "url": "",
-          "listed": 46,
+          "listed": 45,
+          "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-15",
+          "psa": 9,
+          "usd": 152,
+          "company": "PSA",
+          "source": "eBay",
+          "saleType": "Buy Now",
+          "twd": 4910,
+          "url": "",
+          "listed": 152,
           "origin": "user_provided"
         },
         {
@@ -1338,51 +1443,27 @@
           "origin": "user_provided"
         },
         {
-          "date": "2026-10-15",
-          "psa": 2,
-          "usd": 45,
-          "company": "PSA",
-          "source": "eBay",
-          "saleType": "Best Offer",
-          "twd": 1453,
-          "url": "",
-          "listed": 45,
-          "origin": "user_provided"
-        },
-        {
-          "date": "2026-10-15",
-          "psa": 9,
-          "usd": 152,
-          "company": "PSA",
-          "source": "eBay",
-          "saleType": "Buy Now",
-          "twd": 4910,
-          "url": "",
-          "listed": 152,
-          "origin": "user_provided"
-        },
-        {
-          "date": "2026-10-18",
-          "psa": 9,
-          "usd": 134,
+          "date": "2026-10-07",
+          "psa": 8,
+          "usd": 46,
           "company": "PSA",
           "source": "eBay",
           "saleType": "Auction",
-          "twd": 4328,
+          "twd": 1486,
           "url": "",
-          "listed": 134,
+          "listed": 46,
           "origin": "user_provided"
         },
         {
-          "date": "2026-10-18",
-          "psa": 10,
-          "usd": 204,
-          "company": "CGC",
-          "source": "Fanatics",
+          "date": "2026-10-06",
+          "psa": 9,
+          "usd": 225,
+          "company": "PSA",
+          "source": "eBay",
           "saleType": "Auction",
-          "twd": 6589,
+          "twd": 7267,
           "url": "",
-          "listed": 204,
+          "listed": 225,
           "origin": "user_provided"
         },
         {
@@ -2512,6 +2593,27 @@
           "origin": "user_provided"
         },
         {
+          "date": "2026-10-06",
+          "psa": 8,
+          "usd": 2247,
+          "twd": 71344,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/278418523537",
+          "listed": 2247,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "278418523537",
+          "sourceId": "EBAY-v1|278418523537|0",
+          "title": "BLASTOISE 2000 POKEMON BASE SET CHINESE 1ST EDITION #2/102 HOLO RARE PSA 8 Q0895",
+          "bids": 20,
+          "currency": "USD",
+          "fxRate": 31.751,
+          "fxDate": "2026-10-06",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-05",
           "psa": 8,
           "usd": 2247,
@@ -3003,7 +3105,9 @@
           "saleType": "",
           "origin": "price_history.csv"
         }
-      ]
+      ],
+      "cardNo": 2,
+      "pokedexNo": 9
     },
     "zapdos": {
       "zh": "閃電鳥",
@@ -3493,7 +3597,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 16,
+      "pokedexNo": 145
     },
     "mew": {
       "zh": "2006 傳說締造者 夢幻",
@@ -3693,6 +3799,27 @@
           "listed": 2450,
           "saleType": "Buy Now",
           "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-27",
+          "psa": 8.5,
+          "usd": 2450,
+          "twd": 79483,
+          "company": "CGC",
+          "source": "Fanatics",
+          "url": "https://www.fanaticscollect.com/buy-now/602fc0a8-bb57-45a5-99c2-c758ffdc42c2",
+          "listed": 2450,
+          "saleType": "Fixed Price",
+          "origin": "apify_130point",
+          "marketplace": "fanatics",
+          "itemId": "602fc0a8-bb57-45a5-99c2-c758ffdc42c2",
+          "sourceId": "FTCS-602fc0a8-bb57-45a5-99c2-c758ffdc42c2",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition Holo Mewtwo #10 CGC 8.5 NM-MT+",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.442,
+          "fxDate": "2026-10-27",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-10-21",
@@ -4138,7 +4265,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 10,
+      "pokedexNo": 150
     },
     "bulbasaur": {
       "zh": "妙蛙種子",
@@ -4365,7 +4494,9 @@
           "saleType": "",
           "origin": "price_history.csv"
         }
-      ]
+      ],
+      "cardNo": 44,
+      "pokedexNo": 1
     },
     "pikachu": {
       "zh": "皮卡丘",
@@ -4412,7 +4543,7 @@
           "origin": "user_provided"
         },
         {
-          "date": "2026-10-18",
+          "date": "2026-10-19",
           "psa": 10,
           "usd": 9300,
           "twd": 300390,
@@ -4424,7 +4555,7 @@
           "origin": "user_provided"
         },
         {
-          "date": "2026-10-19",
+          "date": "2026-10-18",
           "psa": 10,
           "usd": 9300,
           "twd": 300390,
@@ -4460,18 +4591,6 @@
           "origin": "user_screenshot"
         },
         {
-          "date": "2026-08-04",
-          "psa": 10,
-          "usd": 7150,
-          "twd": 230945,
-          "company": "PSA",
-          "source": "eBay",
-          "url": "",
-          "listed": 7150,
-          "saleType": "Best Offer",
-          "origin": "user_screenshot"
-        },
-        {
           "date": "2026-08-15",
           "psa": "RAW",
           "usd": 399.99,
@@ -4480,6 +4599,18 @@
           "source": "eBay",
           "url": "",
           "listed": 399.99,
+          "saleType": "Best Offer",
+          "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-08-04",
+          "psa": 10,
+          "usd": 7150,
+          "twd": 230945,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 7150,
           "saleType": "Best Offer",
           "origin": "user_screenshot"
         },
@@ -5383,7 +5514,9 @@
           "saleType": "",
           "origin": "price_history.csv"
         }
-      ]
+      ],
+      "cardNo": 58,
+      "pokedexNo": 25
     },
     "mew_ex": {
       "zh": "2006 傳說締造者 夢幻EX",
@@ -5908,7 +6041,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 9,
+      "pokedexNo": 82
     },
     "charizard": {
       "zh": "噴火龍",
@@ -6584,7 +6719,9 @@
           "saleType": "",
           "origin": "price_history.csv"
         }
-      ]
+      ],
+      "cardNo": 4,
+      "pokedexNo": 6
     },
     "machamp": {
       "zh": "怪力",
@@ -6954,7 +7091,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 8,
+      "pokedexNo": 68
     },
     "alakazam": {
       "zh": "胡地",
@@ -6977,6 +7116,27 @@
           "origin": "user_screenshot"
         },
         {
+          "date": "2026-10-17",
+          "psa": 8,
+          "usd": 1050,
+          "twd": 33920,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/277847245351",
+          "listed": 1449,
+          "saleType": "Best Offer Accepted",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "277847245351",
+          "sourceId": "EBAY-v1|277847245351|0",
+          "title": "Pokemon CGC 8 NM/MINT 2000 Alakazam 1st Edition Base Set Chinese Holo Card Swirl",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.305,
+          "fxDate": "2026-10-17",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-12",
           "psa": 9,
           "usd": 3664,
@@ -6986,18 +7146,6 @@
           "url": "",
           "listed": 3664,
           "saleType": "Auction",
-          "origin": "user_provided"
-        },
-        {
-          "date": "2026-09-26",
-          "psa": "RAW",
-          "usd": 890,
-          "twd": 28747,
-          "company": "RAW",
-          "source": "eBay",
-          "url": "",
-          "listed": 890,
-          "saleType": "Best Offer",
           "origin": "user_provided"
         },
         {
@@ -7025,6 +7173,27 @@
           "origin": "user_provided"
         },
         {
+          "date": "2026-09-28",
+          "psa": 8,
+          "usd": 1275,
+          "twd": 40532,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407235936522",
+          "listed": 1275,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407235936522",
+          "sourceId": "EBAY-v1|407235936522|0",
+          "title": "2000 POKEMON CHINESE #1 ALAKAZAM-HOLO 1ST EDITION PSA8",
+          "bids": 31,
+          "currency": "USD",
+          "fxRate": 31.79,
+          "fxDate": "2026-09-28",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-09-27",
           "psa": 8,
           "usd": 1275,
@@ -7035,6 +7204,18 @@
           "listed": 1275,
           "saleType": "Auction",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-09-26",
+          "psa": "RAW",
+          "usd": 890,
+          "twd": 28747,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 890,
+          "saleType": "Best Offer",
+          "origin": "user_provided"
         },
         {
           "date": "2026-09-26",
@@ -7408,7 +7589,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 1,
+      "pokedexNo": 65
     },
     "venusaur": {
       "zh": "妙蛙花",
@@ -7418,6 +7601,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-22",
+          "psa": 8,
+          "usd": 1164.96,
+          "twd": 38420,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/117519072685",
+          "listed": 1164.96,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "117519072685",
+          "sourceId": "EBAY-v1|117519072685|0",
+          "title": "2000 POKEMON CHINESE 1ST EDITION #15 VENUSAUR-HOLO PSA 8",
+          "bids": 25,
+          "currency": "USD",
+          "fxRate": 32.98,
+          "fxDate": "2026-11-22",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-11-21",
           "psa": 8,
@@ -7922,7 +8126,9 @@
           "saleType": "",
           "origin": "price_history.csv"
         }
-      ]
+      ],
+      "cardNo": 15,
+      "pokedexNo": 3
     },
     "chansey": {
       "zh": "吉利蛋",
@@ -7955,6 +8161,27 @@
           "listed": 6100,
           "saleType": "Auction",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-10-26",
+          "psa": 8,
+          "usd": 780,
+          "twd": 25355,
+          "company": "PSA",
+          "source": "Fanatics",
+          "url": "https://www.fanaticscollect.com/weekly/285f43d6-ca3c-11f1-8561-02ffdd86f3d3",
+          "listed": 780,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "fanatics",
+          "itemId": "6737616",
+          "sourceId": "FTCS-6737616",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition Holo Chansey #3 PSA 8 NM-MT",
+          "bids": 23,
+          "currency": "USD",
+          "fxRate": 32.507,
+          "fxDate": "2026-10-26",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-10-17",
@@ -8424,7 +8651,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 3,
+      "pokedexNo": 113
     },
     "nidoking": {
       "zh": "尼多王",
@@ -8833,7 +9062,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 11,
+      "pokedexNo": 34
     },
     "raichu": {
       "zh": "雷丘",
@@ -8843,6 +9074,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-10-23",
+          "psa": 8,
+          "usd": 749.99,
+          "twd": 24384,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/267820757075",
+          "listed": 749.99,
+          "saleType": "Fixed Price",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "267820757075",
+          "sourceId": "EBAY-v1|267820757075|0",
+          "title": "Raichu-Holo 2000 Pokemon 1st Edition Chinese #14 PSA 8",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.512,
+          "fxDate": "2026-10-23",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-10-22",
           "psa": 8,
@@ -9299,7 +9551,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 14,
+      "pokedexNo": 26
     },
     "clefairy": {
       "zh": "皮皮",
@@ -9501,10 +9755,12 @@
           "saleType": "",
           "origin": "price_history.csv"
         }
-      ]
+      ],
+      "cardNo": 5,
+      "pokedexNo": 35
     },
     "hitmonchan": {
-      "zh": "快拳郎(艾比郎)",
+      "zh": "快拳郎（艾比郎）",
       "en": "Hitmonchan",
       "dex": 7,
       "icon": "images/007.png",
@@ -9522,6 +9778,27 @@
           "listed": 276,
           "saleType": "Auction",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-10-14",
+          "psa": 7,
+          "usd": 700,
+          "twd": 22470,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/137486699358",
+          "listed": 700,
+          "saleType": "Fixed Price",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "137486699358",
+          "sourceId": "EBAY-v1|137486699358|0",
+          "title": "Hitmonchan Holo 1st Edition #7 🌀 2000 Pokémon Chinese Base Set PSA 7 Low Pop",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.1,
+          "fxDate": "2026-10-14",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-10-13",
@@ -9560,18 +9837,6 @@
           "origin": "user_provided"
         },
         {
-          "date": "2026-07-27",
-          "psa": 7,
-          "usd": 475,
-          "twd": 15343,
-          "company": "PSA",
-          "source": "eBay",
-          "url": "",
-          "listed": 475,
-          "saleType": "",
-          "origin": "user_screenshot"
-        },
-        {
           "date": "2026-07-28",
           "psa": 8.5,
           "usd": 340,
@@ -9581,6 +9846,18 @@
           "url": "",
           "listed": 340,
           "saleType": "Best Offer",
+          "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-07-27",
+          "psa": 7,
+          "usd": 475,
+          "twd": 15343,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 475,
+          "saleType": "",
           "origin": "user_screenshot"
         },
         {
@@ -9907,10 +10184,12 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 7,
+      "pokedexNo": 107
     },
     "poliwrath": {
-      "zh": "蚊香泳士(快泳蛙)",
+      "zh": "蚊香泳士（快泳蛙）",
       "en": "Poliwrath",
       "dex": 13,
       "icon": "images/013.png",
@@ -9940,6 +10219,27 @@
           "listed": 589,
           "saleType": "Auction",
           "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-14",
+          "psa": 8,
+          "usd": 650,
+          "twd": 20865,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/227534196350",
+          "listed": 685,
+          "saleType": "Best Offer Accepted",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "227534196350",
+          "sourceId": "EBAY-v1|227534196350|0",
+          "title": "2000 Pokemon Poliwrath Holo Chinese Base Set 1st PSA 8 (0538) 13/102",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.1,
+          "fxDate": "2026-10-14",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-10-13",
@@ -10433,7 +10733,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 13,
+      "pokedexNo": 62
     },
     "squirtle": {
       "zh": "傑尼龜",
@@ -10443,6 +10745,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-10-26",
+          "psa": 9,
+          "usd": 186,
+          "twd": 6046,
+          "company": "PSA",
+          "source": "Fanatics",
+          "url": "https://www.fanaticscollect.com/weekly/ef2060a2-bda0-11f1-b464-0a58a9feac02",
+          "listed": 186,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "fanatics",
+          "itemId": "6646680",
+          "sourceId": "FTCS-6646680",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition Squirtle #63 PSA 9 MINT",
+          "bids": 12,
+          "currency": "USD",
+          "fxRate": 32.507,
+          "fxDate": "2026-10-26",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-10-24",
           "psa": "PRI",
@@ -10743,7 +11066,9 @@
           "saleType": "",
           "origin": "price_history.csv"
         }
-      ]
+      ],
+      "cardNo": 63,
+      "pokedexNo": 7
     },
     "gyarados": {
       "zh": "暴鯉龍",
@@ -10778,18 +11103,6 @@
           "origin": "user_provided"
         },
         {
-          "date": "2026-07-30",
-          "psa": 7,
-          "usd": 600,
-          "twd": 19380,
-          "company": "PSA",
-          "source": "eBay",
-          "url": "",
-          "listed": 600,
-          "saleType": "Buy Now",
-          "origin": "user_screenshot"
-        },
-        {
           "date": "2026-08-02",
           "psa": 8,
           "usd": 615,
@@ -10799,6 +11112,18 @@
           "url": "",
           "listed": 615,
           "saleType": "Auction",
+          "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-07-30",
+          "psa": 7,
+          "usd": 600,
+          "twd": 19380,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 600,
+          "saleType": "Buy Now",
           "origin": "user_screenshot"
         },
         {
@@ -11149,7 +11474,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 6,
+      "pokedexNo": 130
     },
     "charmander": {
       "zh": "小火龍",
@@ -11196,18 +11523,6 @@
           "origin": "user_provided"
         },
         {
-          "date": "2026-08-30",
-          "psa": 7,
-          "usd": 103,
-          "twd": 3327,
-          "company": "PSA",
-          "source": "eBay",
-          "url": "",
-          "listed": 103,
-          "saleType": "Auction",
-          "origin": "user_screenshot"
-        },
-        {
           "date": "2026-08-31",
           "psa": 10,
           "usd": 2520,
@@ -11228,6 +11543,18 @@
           "source": "eBay",
           "url": "",
           "listed": 102.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-08-30",
+          "psa": 7,
+          "usd": 103,
+          "twd": 3327,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 103,
           "saleType": "Auction",
           "origin": "user_screenshot"
         },
@@ -11627,7 +11954,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 46,
+      "pokedexNo": 4
     },
     "gengar": {
       "zh": "2006 傳說締造者 耿鬼",
@@ -11635,59 +11964,11 @@
       "dex": 500,
       "icon": "images/lm-gengar.png",
       "accent": "#c9a227",
-    "glow": "rgba(201,162,39,0.12)",
-    "series": "Legend Maker",
-    "records": [
-      {
-        "date": "2026-07-04",
-        "psa": 9,
-        "usd": 301,
-        "twd": 9722,
-        "company": "CGC",
-        "source": "eBay",
-        "url": "",
-        "listed": 301,
-        "saleType": "Auction",
-        "origin": "user_screenshot"
-      },
-      {
-        "date": "2026-06-26",
-        "psa": 9,
-        "usd": 269,
-        "twd": 8689,
-        "company": "PSA",
-        "source": "eBay",
-        "url": "",
-        "listed": 269,
-        "saleType": "Auction",
-        "origin": "user_screenshot"
-      },
-      {
-        "date": "2026-06-20",
-        "psa": "PRI",
-        "usd": 2403,
-        "twd": 77617,
-        "company": "CGC",
-        "source": "eBay",
-        "url": "",
-        "listed": 2403,
-        "saleType": "Auction",
-        "origin": "user_screenshot"
-      },
-      {
-        "date": "2026-05-29",
-        "psa": 8,
-        "usd": 400,
-        "twd": 12920,
-        "company": "PSA",
-        "source": "eBay",
-        "url": "",
-        "listed": 400,
-        "saleType": "Best Offer",
-        "origin": "user_screenshot"
-      },
-      {
-        "date": "2026-07-05",
+      "glow": "rgba(201,162,39,0.12)",
+      "series": "Legend Maker",
+      "records": [
+        {
+          "date": "2026-07-05",
           "psa": 9,
           "usd": 301,
           "twd": 9722,
@@ -11697,6 +11978,54 @@
           "listed": 301,
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
+        },
+        {
+          "date": "2026-07-04",
+          "psa": 9,
+          "usd": 301,
+          "twd": 9722,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 301,
+          "saleType": "Auction",
+          "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-06-26",
+          "psa": 9,
+          "usd": 269,
+          "twd": 8689,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 269,
+          "saleType": "Auction",
+          "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-06-20",
+          "psa": "PRI",
+          "usd": 2403,
+          "twd": 77617,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 2403,
+          "saleType": "Auction",
+          "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-05-29",
+          "psa": 8,
+          "usd": 400,
+          "twd": 12920,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 400,
+          "saleType": "Best Offer",
+          "origin": "user_screenshot"
         },
         {
           "date": "2026-03-20",
@@ -11815,6 +12144,27 @@
           "listed": 211.38,
           "saleType": "Auction",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 1025,
+          "twd": 33748,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/128191090189",
+          "listed": 1025,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "128191090189",
+          "sourceId": "EBAY-v1|128191090189|0",
+          "title": "2000 Pokemon Chinese 1st Edition Wartortle #42/102 PSA 10 GEM MINT",
+          "bids": 34,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-11-17",
@@ -12152,7 +12502,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 42,
+      "pokedexNo": 8
     },
     "charmeleon": {
       "zh": "火恐龍",
@@ -12282,7 +12634,9 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 24,
+      "pokedexNo": 5
     },
     "ivysaur": {
       "zh": "妙蛙草",
@@ -12305,6 +12659,18 @@
           "origin": "user_provided"
         },
         {
+          "date": "2026-08-23",
+          "psa": 9,
+          "usd": 315.1,
+          "twd": 10178,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 315.1,
+          "saleType": "Auction",
+          "origin": "user_screenshot"
+        },
+        {
           "date": "2026-08-20",
           "psa": "RAW",
           "usd": 123,
@@ -12314,18 +12680,6 @@
           "url": "",
           "listed": 123,
           "saleType": "Best Offer",
-          "origin": "user_screenshot"
-        },
-        {
-          "date": "2026-08-23",
-          "psa": 9,
-          "usd": 315.10,
-          "twd": 10178,
-          "company": "PSA",
-          "source": "eBay",
-          "url": "",
-          "listed": 315.10,
-          "saleType": "Auction",
           "origin": "user_screenshot"
         },
         {
@@ -12568,13 +12922,15 @@
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
         }
-      ]
+      ],
+      "cardNo": 30,
+      "pokedexNo": 2
     },
     "dewgong": {
       "zh": "白海獅",
       "en": "Dewgong",
       "dex": 25,
-      "icon": "images/card-placeholder.svg",
+      "icon": "images/025.png",
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
@@ -12589,8 +12945,31 @@
           "listed": 166,
           "saleType": "Auction",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-10-03",
+          "psa": 8,
+          "usd": 74.33,
+          "twd": 2371,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407248918226",
+          "listed": 74.33,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407248918226",
+          "sourceId": "EBAY-v1|407248918226|0",
+          "title": "2000 POKEMON CHINESE #25 DEWGONG 1ST EDITION PSA8",
+          "bids": 11,
+          "currency": "USD",
+          "fxRate": 31.895,
+          "fxDate": "2026-10-03",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         }
-      ]
+      ],
+      "cardNo": 25,
+      "pokedexNo": 87
     },
     "pokemon_breeder": {
       "zh": "寶可夢飼養員",
@@ -12695,30 +13074,6 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
-          "date": "2026-10-22",
-          "psa": "RAW",
-          "usd": 214.5,
-          "twd": 6973,
-          "company": "RAW",
-          "source": "eBay",
-          "url": "",
-          "listed": 214.5,
-          "saleType": "Auction",
-          "origin": "user_screenshot"
-        },
-        {
-          "date": "2026-10-10",
-          "psa": 10,
-          "usd": 900,
-          "twd": 28688,
-          "company": "PSA",
-          "source": "eBay",
-          "url": "",
-          "listed": 900,
-          "saleType": "Buy Now",
-          "origin": "user_screenshot"
-        },
-        {
           "date": "2026-11-20",
           "psa": 9.5,
           "usd": 150,
@@ -12740,6 +13095,30 @@
           "url": "",
           "listed": 361,
           "saleType": "Auction",
+          "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-10-22",
+          "psa": "RAW",
+          "usd": 214.5,
+          "twd": 6973,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 214.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-10-10",
+          "psa": 10,
+          "usd": 900,
+          "twd": 28688,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 900,
+          "saleType": "Buy Now",
           "origin": "user_screenshot"
         },
         {
@@ -12791,6 +13170,1205 @@
           "origin": "user_screenshot"
         }
       ]
+    },
+    "dratini": {
+      "cardNo": 26,
+      "pokedexNo": 147,
+      "zh": "迷你龍",
+      "en": "Dratini",
+      "icon": "images/026.png",
+      "dex": 26,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "farfetchd": {
+      "cardNo": 27,
+      "pokedexNo": 83,
+      "zh": "大蔥鴨",
+      "en": "Farfetch'd",
+      "icon": "images/027.png",
+      "dex": 27,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-03",
+          "psa": 9,
+          "usd": 157.83,
+          "twd": 5034,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407248918225",
+          "listed": 157.83,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407248918225",
+          "sourceId": "EBAY-v1|407248918225|0",
+          "title": "2000 POKEMON CHINESE #27 FARFETCH'D 1ST EDITION PSA9",
+          "bids": 11,
+          "currency": "USD",
+          "fxRate": 31.895,
+          "fxDate": "2026-10-03",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "growlithe": {
+      "cardNo": 28,
+      "pokedexNo": 58,
+      "zh": "卡蒂狗",
+      "en": "Growlithe",
+      "icon": "images/028.png",
+      "dex": 28,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "haunter": {
+      "cardNo": 29,
+      "pokedexNo": 93,
+      "zh": "鬼斯通",
+      "en": "Haunter",
+      "icon": "images/029.png",
+      "dex": 29,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-04",
+          "psa": 8,
+          "usd": 156.73,
+          "twd": 4996,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407252627392",
+          "listed": 156.73,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407252627392",
+          "sourceId": "EBAY-v1|407252627392|0",
+          "title": "2000 POKEMON CHINESE #29 HAUNTER 1ST EDITION PSA8",
+          "bids": 9,
+          "currency": "USD",
+          "fxRate": 31.876,
+          "fxDate": "2026-10-04",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "jynx": {
+      "cardNo": 31,
+      "pokedexNo": 124,
+      "zh": "迷唇姐",
+      "en": "Jynx",
+      "icon": "images/031.png",
+      "dex": 31,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "kadabra": {
+      "cardNo": 32,
+      "pokedexNo": 64,
+      "zh": "勇基拉",
+      "en": "Kadabra",
+      "icon": "images/032.png",
+      "dex": 32,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 159.5,
+          "twd": 5252,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/128191090092",
+          "listed": 159.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "128191090092",
+          "sourceId": "EBAY-v1|128191090092|0",
+          "title": "2000 Pokemon Chinese 1st Edition Kadabra Base #32/102 CGC 10 GEM MINT",
+          "bids": 9,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "kakuna": {
+      "cardNo": 33,
+      "pokedexNo": 14,
+      "zh": "鐵殼蛹",
+      "en": "Kakuna",
+      "icon": "images/033.png",
+      "dex": 33,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-02",
+          "psa": 9,
+          "usd": 134.73,
+          "twd": 4298,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407246570747",
+          "listed": 134.73,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407246570747",
+          "sourceId": "EBAY-v1|407246570747|0",
+          "title": "2000 POKEMON CHINESE #33 KAKUNA 1ST EDITION PSA9",
+          "bids": 11,
+          "currency": "USD",
+          "fxRate": 31.901,
+          "fxDate": "2026-10-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "machoke": {
+      "cardNo": 34,
+      "pokedexNo": 67,
+      "zh": "豪力",
+      "en": "Machoke",
+      "icon": "images/034.png",
+      "dex": 34,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-05",
+          "psa": 9,
+          "usd": 161.13,
+          "twd": 5125,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407255184393",
+          "listed": 161.13,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407255184393",
+          "sourceId": "EBAY-v1|407255184393|0",
+          "title": "2000 POKEMON CHINESE #34 MACHOKE 1ST EDITION PSA9",
+          "bids": 13,
+          "currency": "USD",
+          "fxRate": 31.808,
+          "fxDate": "2026-10-05",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-04",
+          "psa": 9,
+          "usd": 161.5,
+          "twd": 5148,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407252627394",
+          "listed": 161.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407252627394",
+          "sourceId": "EBAY-v1|407252627394|0",
+          "title": "2000 POKEMON CHINESE #34 MACHOKE 1ST EDITION PSA9",
+          "bids": 23,
+          "currency": "USD",
+          "fxRate": 31.876,
+          "fxDate": "2026-10-04",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "magmar": {
+      "cardNo": 36,
+      "pokedexNo": 126,
+      "zh": "鴨嘴火獸",
+      "en": "Magmar",
+      "icon": "images/036.png",
+      "dex": 36,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-13",
+          "psa": 9,
+          "usd": 185,
+          "twd": 6098,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/900003923222",
+          "listed": 200,
+          "saleType": "Best Offer Accepted",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "900003923222",
+          "sourceId": "EBAY-v1|900003923222|0",
+          "title": "2000 POKEMON CHINESE 1ST EDITION #36 MAGMAR PSA 9",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.964,
+          "fxDate": "2026-11-13",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-03",
+          "psa": 9,
+          "usd": 145,
+          "twd": 4625,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407248918227",
+          "listed": 145,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407248918227",
+          "sourceId": "EBAY-v1|407248918227|0",
+          "title": "2000 POKEMON CHINESE #36 MAGMAR 1ST EDITION PSA9",
+          "bids": 8,
+          "currency": "USD",
+          "fxRate": 31.895,
+          "fxDate": "2026-10-03",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "nidorino": {
+      "cardNo": 37,
+      "pokedexNo": 33,
+      "zh": "尼多力諾",
+      "en": "Nidorino",
+      "icon": "images/037.png",
+      "dex": 37,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 76,
+          "twd": 2502,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/377640495513",
+          "listed": 76,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "377640495513",
+          "sourceId": "EBAY-v1|377640495513|0",
+          "title": "2000 Pokemon Chinese 1st Edition Nidorino Base #37/102 CGC 10 GEM MINT",
+          "bids": 9,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "poliwhirl": {
+      "cardNo": 38,
+      "pokedexNo": 61,
+      "zh": "蚊香君",
+      "en": "Poliwhirl",
+      "icon": "images/038.png",
+      "dex": 38,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "porygon": {
+      "cardNo": 39,
+      "pokedexNo": 137,
+      "zh": "多邊獸",
+      "en": "Porygon",
+      "icon": "images/039.png",
+      "dex": 39,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "raticate": {
+      "cardNo": 40,
+      "pokedexNo": 20,
+      "zh": "拉達",
+      "en": "Raticate",
+      "icon": "images/040.png",
+      "dex": 40,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "seel": {
+      "cardNo": 41,
+      "pokedexNo": 86,
+      "zh": "小海獅",
+      "en": "Seel",
+      "icon": "images/041.png",
+      "dex": 41,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-02",
+          "psa": 9,
+          "usd": 162,
+          "twd": 5168,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407246570734",
+          "listed": 162,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407246570734",
+          "sourceId": "EBAY-v1|407246570734|0",
+          "title": "2000 POKEMON CHINESE #41 SEEL 1ST EDITION PSA9",
+          "bids": 7,
+          "currency": "USD",
+          "fxRate": 31.901,
+          "fxDate": "2026-10-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "abra": {
+      "cardNo": 43,
+      "pokedexNo": 63,
+      "zh": "凱西",
+      "en": "Abra",
+      "icon": "images/043.png",
+      "dex": 43,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 143.5,
+          "twd": 4725,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/377640495341",
+          "listed": 143.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "377640495341",
+          "sourceId": "EBAY-v1|377640495341|0",
+          "title": "2000 Pokemon Chinese 1st Edition Abra Common #43/102 CGC 10 GEM MINT",
+          "bids": 6,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-26",
+          "psa": 10,
+          "usd": 72,
+          "twd": 2341,
+          "company": "CGC",
+          "source": "Fanatics",
+          "url": "https://www.fanaticscollect.com/weekly/0cb455d4-c719-11f1-bb28-0a58a9feac02",
+          "listed": 72,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "fanatics",
+          "itemId": "6712482",
+          "sourceId": "FTCS-6712482",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition Abra #43 CGC 10 GEM MINT",
+          "bids": 13,
+          "currency": "USD",
+          "fxRate": 32.507,
+          "fxDate": "2026-10-26",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "caterpie": {
+      "cardNo": 45,
+      "pokedexNo": 10,
+      "zh": "綠毛蟲",
+      "en": "Caterpie",
+      "icon": "images/045.png",
+      "dex": 45,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-04",
+          "psa": 9,
+          "usd": 126.5,
+          "twd": 4032,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407252627397",
+          "listed": 126.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407252627397",
+          "sourceId": "EBAY-v1|407252627397|0",
+          "title": "2000 POKEMON CHINESE #45 CATERPIE 1ST EDITION PSA9",
+          "bids": 10,
+          "currency": "USD",
+          "fxRate": 31.876,
+          "fxDate": "2026-10-04",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "diglett": {
+      "cardNo": 47,
+      "pokedexNo": 50,
+      "zh": "地鼠",
+      "en": "Diglett",
+      "icon": "images/047.png",
+      "dex": 47,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-05",
+          "psa": 9,
+          "usd": 129.5,
+          "twd": 4119,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407255184392",
+          "listed": 129.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407255184392",
+          "sourceId": "EBAY-v1|407255184392|0",
+          "title": "2000 POKEMON CHINESE #47 DIGLETT 1ST EDITION PSA9",
+          "bids": 10,
+          "currency": "USD",
+          "fxRate": 31.808,
+          "fxDate": "2026-10-05",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-04",
+          "psa": 7,
+          "usd": 32,
+          "twd": 1020,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407252627395",
+          "listed": 32,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407252627395",
+          "sourceId": "EBAY-v1|407252627395|0",
+          "title": "2000 POKEMON CHINESE #47 DIGLETT 1ST EDITION PSA7",
+          "bids": 6,
+          "currency": "USD",
+          "fxRate": 31.876,
+          "fxDate": "2026-10-04",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "doduo": {
+      "cardNo": 48,
+      "pokedexNo": 84,
+      "zh": "嘟嘟",
+      "en": "Doduo",
+      "icon": "images/048.png",
+      "dex": 48,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 56,
+          "twd": 1844,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/377640495580",
+          "listed": 56,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "377640495580",
+          "sourceId": "EBAY-v1|377640495580|0",
+          "title": "2000 Pokemon Chinese 1st Edition Doduo Base #48/102 CGC 10 GEM MINT",
+          "bids": 5,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-03",
+          "psa": 8,
+          "usd": 62,
+          "twd": 1977,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407248918224",
+          "listed": 62,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407248918224",
+          "sourceId": "EBAY-v1|407248918224|0",
+          "title": "2000 POKEMON CHINESE #48 DODUO 1ST EDITION PSA8",
+          "bids": 8,
+          "currency": "USD",
+          "fxRate": 31.895,
+          "fxDate": "2026-10-03",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-02",
+          "psa": 9,
+          "usd": 135.83,
+          "twd": 4333,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407246570728",
+          "listed": 135.83,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407246570728",
+          "sourceId": "EBAY-v1|407246570728|0",
+          "title": "2000 POKEMON CHINESE #48 DODUO 1ST EDITION PSA9",
+          "bids": 16,
+          "currency": "USD",
+          "fxRate": 31.901,
+          "fxDate": "2026-10-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "drowzee": {
+      "cardNo": 49,
+      "pokedexNo": 96,
+      "zh": "催眠貘",
+      "en": "Drowzee",
+      "icon": "images/049.png",
+      "dex": 49,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "gastly": {
+      "cardNo": 50,
+      "pokedexNo": 92,
+      "zh": "鬼斯",
+      "en": "Gastly",
+      "icon": "images/050.png",
+      "dex": 50,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-05",
+          "psa": 8,
+          "usd": 99,
+          "twd": 3149,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407255184394",
+          "listed": 99,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407255184394",
+          "sourceId": "EBAY-v1|407255184394|0",
+          "title": "2000 POKEMON CHINESE #50 GASTLY 1ST EDITION PSA8",
+          "bids": 15,
+          "currency": "USD",
+          "fxRate": 31.808,
+          "fxDate": "2026-10-05",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "koffing": {
+      "cardNo": 51,
+      "pokedexNo": 109,
+      "zh": "瓦斯彈",
+      "en": "Koffing",
+      "icon": "images/051.png",
+      "dex": 51,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-09-28",
+          "psa": 9,
+          "usd": 153.5,
+          "twd": 4880,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407235936531",
+          "listed": 153.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407235936531",
+          "sourceId": "EBAY-v1|407235936531|0",
+          "title": "2000 POKEMON CHINESE #51 KOFFING 1ST EDITION PSA9",
+          "bids": 25,
+          "currency": "USD",
+          "fxRate": 31.79,
+          "fxDate": "2026-09-28",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "machop": {
+      "cardNo": 52,
+      "pokedexNo": 66,
+      "zh": "腕力",
+      "en": "Machop",
+      "icon": "images/052.png",
+      "dex": 52,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 2025,
+          "twd": 66673,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/377640496154",
+          "listed": 2025,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "377640496154",
+          "sourceId": "EBAY-v1|377640496154|0",
+          "title": "2000 Pokemon Chinese 1st Edition Machop #52/102 PSA 10 GEM MINT",
+          "bids": 29,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-02",
+          "psa": 9,
+          "usd": 399.99,
+          "twd": 13000,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/267824728556",
+          "listed": 399.99,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "267824728556",
+          "sourceId": "EBAY-v1|267824728556|0",
+          "title": "PSA 9 MINT Machop 1st Edition 52/102 Pokémon 2000 Chinese Base Set Graded Card",
+          "bids": 1,
+          "currency": "USD",
+          "fxRate": 32.5,
+          "fxDate": "2026-11-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-27",
+          "psa": 10,
+          "usd": 139,
+          "twd": 4509,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/336331624044",
+          "listed": 199,
+          "saleType": "Best Offer Accepted",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "336331624044",
+          "sourceId": "EBAY-v1|336331624044|0",
+          "title": "2000 Machop 52/102 1st Edition Base Set CGC 10 Chinese",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.442,
+          "fxDate": "2026-10-27",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-03",
+          "psa": 9,
+          "usd": 134.83,
+          "twd": 4300,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407248918228",
+          "listed": 134.83,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407248918228",
+          "sourceId": "EBAY-v1|407248918228|0",
+          "title": "2000 POKEMON CHINESE #52 MACHOP 1ST EDITION PSA9",
+          "bids": 6,
+          "currency": "USD",
+          "fxRate": 31.895,
+          "fxDate": "2026-10-03",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "magnemite": {
+      "cardNo": 53,
+      "pokedexNo": 81,
+      "zh": "小磁怪",
+      "en": "Magnemite",
+      "icon": "images/053-magnemite.png",
+      "dex": 53,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-02",
+          "psa": 9,
+          "usd": 121.38,
+          "twd": 3872,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407246570731",
+          "listed": 121.38,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407246570731",
+          "sourceId": "EBAY-v1|407246570731|0",
+          "title": "2000 POKEMON CHINESE #53 MAGNEMITE 1ST EDITION PSA9",
+          "bids": 8,
+          "currency": "USD",
+          "fxRate": 31.901,
+          "fxDate": "2026-10-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "metapod": {
+      "cardNo": 54,
+      "pokedexNo": 11,
+      "zh": "鐵甲蛹",
+      "en": "Metapod",
+      "icon": "images/054.png",
+      "dex": 54,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-03",
+          "psa": 9,
+          "usd": 20.5,
+          "twd": 654,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407248918230",
+          "listed": 20.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407248918230",
+          "sourceId": "EBAY-v1|407248918230|0",
+          "title": "2000 POKEMON CHINESE #54 METAPOD 1ST EDITION PSA9",
+          "bids": 9,
+          "currency": "USD",
+          "fxRate": 31.895,
+          "fxDate": "2026-10-03",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-02",
+          "psa": 8,
+          "usd": 62,
+          "twd": 1978,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407246570736",
+          "listed": 62,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407246570736",
+          "sourceId": "EBAY-v1|407246570736|0",
+          "title": "2000 POKEMON CHINESE #54 METAPOD 1ST EDITION PSA8",
+          "bids": 9,
+          "currency": "USD",
+          "fxRate": 31.901,
+          "fxDate": "2026-10-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "nidoran_male": {
+      "cardNo": 55,
+      "pokedexNo": 32,
+      "zh": "尼多朗",
+      "en": "Nidoran♂",
+      "icon": "images/055.png",
+      "dex": 55,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "onix": {
+      "cardNo": 56,
+      "pokedexNo": 95,
+      "zh": "大岩蛇",
+      "en": "Onix",
+      "icon": "images/056.png",
+      "dex": 56,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 1125,
+          "twd": 37041,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/377640496066",
+          "listed": 1125,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "377640496066",
+          "sourceId": "EBAY-v1|377640496066|0",
+          "title": "2000 Pokemon Chinese 1st Edition Onix #56/102 PSA 10 GEM MINT",
+          "bids": 29,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "pidgey": {
+      "cardNo": 57,
+      "pokedexNo": 16,
+      "zh": "波波",
+      "en": "Pidgey",
+      "icon": "images/057.png",
+      "dex": 57,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 1575,
+          "twd": 51857,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/128191090296",
+          "listed": 1575,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "128191090296",
+          "sourceId": "EBAY-v1|128191090296|0",
+          "title": "2000 Pokemon Chinese 1st Edition Pidgey #57/102 PSA 10 GEM MINT",
+          "bids": 21,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "poliwag": {
+      "cardNo": 59,
+      "pokedexNo": 60,
+      "zh": "蚊香蝌蚪",
+      "en": "Poliwag",
+      "icon": "images/059.png",
+      "dex": 59,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "ponyta": {
+      "cardNo": 60,
+      "pokedexNo": 77,
+      "zh": "小火馬",
+      "en": "Ponyta",
+      "icon": "images/060.png",
+      "dex": 60,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "rattata": {
+      "cardNo": 61,
+      "pokedexNo": 19,
+      "zh": "小拉達",
+      "en": "Rattata",
+      "icon": "images/061.png",
+      "dex": 61,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 62,
+          "twd": 2041,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/377640495423",
+          "listed": 62,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "377640495423",
+          "sourceId": "EBAY-v1|377640495423|0",
+          "title": "2000 Pokemon Chinese 1st Edition Rattata Base #61/102 CGC 10 GEM MINT",
+          "bids": 9,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-04",
+          "psa": 9,
+          "usd": 119.75,
+          "twd": 3817,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407252627393",
+          "listed": 119.75,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407252627393",
+          "sourceId": "EBAY-v1|407252627393|0",
+          "title": "2000 POKEMON CHINESE #61 RATTATA 1ST EDITION PSA9",
+          "bids": 15,
+          "currency": "USD",
+          "fxRate": 31.876,
+          "fxDate": "2026-10-04",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "sandshrew": {
+      "cardNo": 62,
+      "pokedexNo": 27,
+      "zh": "穿山鼠",
+      "en": "Sandshrew",
+      "icon": "images/062.png",
+      "dex": 62,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "starmie": {
+      "cardNo": 64,
+      "pokedexNo": 121,
+      "zh": "寶石海星",
+      "en": "Starmie",
+      "icon": "images/064.png",
+      "dex": 64,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "staryu": {
+      "cardNo": 65,
+      "pokedexNo": 120,
+      "zh": "海星星",
+      "en": "Staryu",
+      "icon": "images/065.png",
+      "dex": 65,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "tangela": {
+      "cardNo": 66,
+      "pokedexNo": 114,
+      "zh": "蔓藤怪",
+      "en": "Tangela",
+      "icon": "images/066.png",
+      "dex": 66,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-02",
+          "psa": 9,
+          "usd": 121.38,
+          "twd": 3872,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407246570725",
+          "listed": 121.38,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407246570725",
+          "sourceId": "EBAY-v1|407246570725|0",
+          "title": "2000 POKEMON CHINESE #66 TANGELA 1ST EDITION PSA9",
+          "bids": 10,
+          "currency": "USD",
+          "fxRate": 31.901,
+          "fxDate": "2026-10-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "voltorb": {
+      "cardNo": 67,
+      "pokedexNo": 100,
+      "zh": "霹靂電球",
+      "en": "Voltorb",
+      "icon": "images/067.png",
+      "dex": 67,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 2025,
+          "twd": 66673,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/128191090131",
+          "listed": 2025,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "128191090131",
+          "sourceId": "EBAY-v1|128191090131|0",
+          "title": "2000 Pokemon Chinese 1st Edition Voltorb #67/102 PSA 10 GEM MINT",
+          "bids": 28,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "vulpix": {
+      "cardNo": 68,
+      "pokedexNo": 37,
+      "zh": "六尾",
+      "en": "Vulpix",
+      "icon": "images/068.png",
+      "dex": 68,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": []
+    },
+    "weedle": {
+      "cardNo": 69,
+      "pokedexNo": 13,
+      "zh": "獨角蟲",
+      "en": "Weedle",
+      "icon": "images/069.png",
+      "dex": 69,
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 119.3,
+          "twd": 3928,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/128191089918",
+          "listed": 119.3,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "128191089918",
+          "sourceId": "EBAY-v1|128191089918|0",
+          "title": "2000 Pokemon Chinese 1st Edition Weedle Common #69/102 CGC 10 GEM MINT",
+          "bids": 8,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-09",
+          "psa": 8.5,
+          "usd": 27.99,
+          "twd": 892,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/127705205031",
+          "listed": 27.99,
+          "saleType": "Fixed Price",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "127705205031",
+          "sourceId": "EBAY-v1|127705205031|0",
+          "title": "CGC 8.5 NM/MINT Chinese Weedle Base Set 1st Edition Common 2000 Pokemon 69/102",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.879,
+          "fxDate": "2026-10-09",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-03",
+          "psa": 9,
+          "usd": 116.5,
+          "twd": 3716,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407248918231",
+          "listed": 116.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407248918231",
+          "sourceId": "EBAY-v1|407248918231|0",
+          "title": "2000 POKEMON CHINESE #69 WEEDLE 1ST EDITION PSA9",
+          "bids": 15,
+          "currency": "USD",
+          "fxRate": 31.895,
+          "fxDate": "2026-10-03",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    }
+  },
+  "apifySync": {
+    "lastSuccessfulAt": "2026-12-01T01:05:50.807Z",
+    "runId": "1EcXNQ923BV8BO1SH",
+    "query": "CHINESE 2000 1ST",
+    "received": 200,
+    "inserted": 51,
+    "skipped": {
+      "unmatched_card": 37,
+      "duplicate": 7,
+      "unparsed_grade": 102,
+      "non_usd": 3
     }
   }
 }
