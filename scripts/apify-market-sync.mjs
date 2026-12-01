@@ -93,7 +93,8 @@ export function parseGrade(title) {
   const normalized = title.replace(/\bbeckett\b/gi, 'BGS');
   const grader = '(PSA|CGC|BGS|SGC)';
   const number = '(10|9\.5|9|8\.5|8|7\.5|7|6\.5|6|5\.5|5|4\.5|4|3\.5|3|2\.5|2|1\.5|1)';
-  const after = new RegExp(`\\b${grader}\\s*#?\\s*${number}\\b`, 'i').exec(normalized);
+  const gradeLabel = '(?:(?:GEM\\s+)?MINT|NEAR\\s+MINT|NM[-\\s]?MT)';
+  const after = new RegExp(`\\b${grader}\\s*(?:${gradeLabel}\\s*)?#?\\s*${number}\\b`, 'i').exec(normalized);
   const before = new RegExp(`\\b${number}\\s*${grader}\\b`, 'i').exec(normalized);
   const found = after ?? before;
   if (found) {
@@ -124,6 +125,10 @@ export function canonicalListingKey(sale) {
   if (url) return `url:${url.toLowerCase()}`;
   if (sale.sourceId) return `source:${sale.sourceId}`;
   return null;
+}
+
+export function shouldUseSeedDataset({ hasSuccessfulSync, seedDatasetId, reprocessSeed = false }) {
+  return Boolean(seedDatasetId && (!hasSuccessfulSync || reprocessSeed));
 }
 
 function reviewCsvRecord(sale, runId, reason) {
@@ -348,7 +353,8 @@ function shouldSkip(data, force) {
 export async function sync({ token = process.env.APIFY_API_TOKEN, force = process.env.FORCE_SYNC === 'true' } = {}) {
   if (!token) throw new Error('APIFY_API_TOKEN is not configured');
   const data = JSON.parse(await fs.readFile(DATA_PATH, 'utf8'));
-  if (shouldSkip(data, force)) {
+  const reprocessSeed = process.env.APIFY_REPROCESS_SEED === 'true';
+  if (shouldSkip(data, force || reprocessSeed)) {
     console.log('Skipping: last successful sync was less than 72 hours ago.');
     return { skipped: true };
   }
@@ -356,7 +362,12 @@ export async function sync({ token = process.env.APIFY_API_TOKEN, force = proces
   data.cards = mergeCatalogCards(data.cards, catalog.cards || []);
   const seedDatasetId = process.env.APIFY_SEED_DATASET_ID;
   const seedRunId = process.env.APIFY_SEED_RUN_ID;
-  const result = !data.apifySync?.lastSuccessfulAt && seedDatasetId
+  if (reprocessSeed && !seedDatasetId) throw new Error('APIFY_SEED_DATASET_ID is required when APIFY_REPROCESS_SEED=true');
+  const result = shouldUseSeedDataset({
+    hasSuccessfulSync: Boolean(data.apifySync?.lastSuccessfulAt),
+    seedDatasetId,
+    reprocessSeed,
+  })
     ? { runId: seedRunId || seedDatasetId, sales: await fetchDataset(token, seedDatasetId) }
     : await runActor(token);
   const { runId, sales } = result;

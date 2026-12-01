@@ -17,6 +17,11 @@ on:
         required: false
         default: false
         type: boolean
+      reprocess_seed:
+        description: Re-read the existing seed dataset without starting a paid Actor run
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -47,6 +52,7 @@ jobs:
           APIFY_SEED_DATASET_ID: eK1jWYLU5Ouuhwmcw
           APIFY_SEED_RUN_ID: 1EcXNQ923BV8BO1SH
           FORCE_SYNC: ${{ inputs.force }}
+          APIFY_REPROCESS_SEED: ${{ inputs.reprocess_seed }}
         run: node scripts/apify-market-sync.mjs
 
       - name: Commit updated market data
