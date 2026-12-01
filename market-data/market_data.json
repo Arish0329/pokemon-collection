@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T01:05:50.807Z",
-  "recordCount": 1084,
+  "generatedAt": "2026-12-01T03:26:15.438Z",
+  "recordCount": 1102,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -3128,6 +3128,27 @@
           "listed": 3056,
           "saleType": "Auction",
           "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 3056.1,
+          "twd": 97456,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-holo-16-zapdos-psa-mint-9x43om",
+          "listed": 3056.1,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-holo-16-zapdos-psa-mint-9x43om",
+          "sourceId": "GOLD-202609-2316-3855-f87fa9f0-46ec-4737-b6db-db902b180fe0",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition Holo #16 Zapdos - PSA MINT 9",
+          "bids": 43,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-08-15",
@@ -6744,6 +6765,27 @@
           "origin": "user_screenshot"
         },
         {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 7076,
+          "twd": 225647,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-8-machamp-psa-mint-9p2xlp",
+          "listed": 7076,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-8-machamp-psa-mint-9p2xlp",
+          "sourceId": "GOLD-202609-2313-5019-7a4ff50b-50e1-474a-a888-e84d63a8e4bd",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #8 Machamp - PSA MINT 9",
+          "bids": 52,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-06-16",
           "psa": 7,
           "usd": 200,
@@ -7147,6 +7189,27 @@
           "listed": 3664,
           "saleType": "Auction",
           "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 3663.66,
+          "twd": 116830,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-holo-1-alakazam-psa-mint-9qhd1v",
+          "listed": 3663.66,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-holo-1-alakazam-psa-mint-9qhd1v",
+          "sourceId": "GOLD-202609-2313-5019-419e3edb-76de-4b4e-8e95-ec8855854b36",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition Holo #1 Alakazam - PSA MINT 9",
+          "bids": 41,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-09-30",
@@ -8151,6 +8214,27 @@
           "origin": "user_screenshot"
         },
         {
+          "date": "2026-11-02",
+          "psa": 9,
+          "usd": 6100,
+          "twd": 198250,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-3-chansey-holo-psa-mint-9mu9as",
+          "listed": 6100,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-3-chansey-holo-psa-mint-9mu9as",
+          "sourceId": "GOLD-202610-1420-4808-cb998023-3cc4-4cef-8e50-a8f61f82a057",
+          "title": "2000 Pokemon Chinese Base Set 1st Ed #3 Chansey Holo - PSA MINT 9",
+          "bids": 87,
+          "currency": "USD",
+          "fxRate": 32.5,
+          "fxDate": "2026-11-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-11-01",
           "psa": 9,
           "usd": 6100,
@@ -8206,6 +8290,27 @@
           "listed": 763,
           "saleType": "Auction",
           "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-12",
+          "psa": 8,
+          "usd": 762.5,
+          "twd": 24315,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-holo-3-chansey-psa-nm-mt-8y0k2z",
+          "listed": 762.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-holo-3-chansey-psa-nm-mt-8y0k2z",
+          "sourceId": "GOLD-202609-2313-5019-1926a1f3-6cac-40a9-97e9-b7bb910a2219",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition Holo #3 Chansey - PSA NM-MT 8",
+          "bids": 22,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-08-31",
@@ -9118,6 +9223,27 @@
           "listed": 885,
           "saleType": "Auction",
           "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 884.5,
+          "twd": 28206,
+          "company": "CGC",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-holo-14-raichu-cgc-mint-9pvx0r",
+          "listed": 884.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-holo-14-raichu-cgc-mint-9pvx0r",
+          "sourceId": "GOLD-202609-2316-2139-e5dc9456-7f43-4925-bfda-3e42791b21b3",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition Holo #14 Raichu - CGC MINT 9",
+          "bids": 22,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-06-07",
@@ -10789,6 +10915,27 @@
           "listed": 177,
           "saleType": "Auction",
           "origin": "user_provided"
+        },
+        {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 176.9,
+          "twd": 5641,
+          "company": "CGC",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-63-squirtle-cgc-mint-9m3ned",
+          "listed": 176.9,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-63-squirtle-cgc-mint-9m3ned",
+          "sourceId": "GOLD-202609-2316-2135-f61159e4-ce37-4917-993e-e6413d5c1967",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #63 Squirtle - CGC MINT 9",
+          "bids": 20,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-09-27",
@@ -13180,7 +13327,29 @@
       "dex": 26,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 90,
+          "twd": 2870,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-26-dratini-psa-mint-911ynj",
+          "listed": 90,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-26-dratini-psa-mint-911ynj",
+          "sourceId": "GOLD-202609-2316-2135-1a666fde-2e94-47d1-8eba-cafb46badc29",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #26 Dratini - PSA MINT 9",
+          "bids": 19,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
     },
     "farfetchd": {
       "cardNo": 27,
@@ -13192,6 +13361,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 197.64,
+          "twd": 6303,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-27-farfetch-d-psa-mint-9jhdg7",
+          "listed": 197.64,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-27-farfetch-d-psa-mint-9jhdg7",
+          "sourceId": "GOLD-202609-2316-2135-8e1edc90-d06f-4158-acbf-88a7eea909d6",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #27 Farfetch'd - PSA MINT 9",
+          "bids": 35,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-10-03",
           "psa": 9,
@@ -13224,7 +13414,29 @@
       "dex": 28,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-10-12",
+          "psa": 8,
+          "usd": 43,
+          "twd": 1371,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-28-growlithe-psa-nm-mt-8sin61",
+          "listed": 43,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-28-growlithe-psa-nm-mt-8sin61",
+          "sourceId": "GOLD-202609-2316-2135-a985c39e-7208-46d3-8d01-a1b19a259717",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #28 Growlithe - PSA NM-MT 8",
+          "bids": 8,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
     },
     "haunter": {
       "cardNo": 29,
@@ -13422,6 +13634,27 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 125.66,
+          "twd": 4007,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-36-magmar-psa-mint-9of1g2",
+          "listed": 125.66,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-36-magmar-psa-mint-9of1g2",
+          "sourceId": "GOLD-202609-2316-2135-2372d4a3-7068-467c-b299-920ec71e251e",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #36 Magmar - PSA MINT 9",
+          "bids": 26,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-03",
           "psa": 9,
           "usd": 145,
@@ -13473,6 +13706,27 @@
           "currency": "USD",
           "fxRate": 32.925,
           "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 115.9,
+          "twd": 3696,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-37-nidorino-psa-mint-9xj42k",
+          "listed": 115.9,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-37-nidorino-psa-mint-9xj42k",
+          "sourceId": "GOLD-202609-2313-5021-8b65b27b-e4f3-4a34-b889-edaa1e0a90be",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #37 Nidorino - PSA MINT 9",
+          "bids": 28,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         }
       ]
@@ -13594,6 +13848,27 @@
           "fxRate": 32.507,
           "fxDate": "2026-10-26",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 104,
+          "twd": 3316,
+          "company": "CGC",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-43-abra-cgc-mint-99d3qq",
+          "listed": 104,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-43-abra-cgc-mint-99d3qq",
+          "sourceId": "GOLD-202609-2313-5021-a66d6611-86c3-4f54-8a7a-7025972d0471",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #43 Abra - CGC MINT 9",
+          "bids": 12,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         }
       ]
     },
@@ -13640,6 +13915,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 74,
+          "twd": 2360,
+          "company": "CGC",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-47-diglett-cgc-mint-9f85v2",
+          "listed": 74,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-47-diglett-cgc-mint-9f85v2",
+          "sourceId": "GOLD-202609-2313-5021-d819f008-3143-4299-9464-ecd84b512904",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #47 Diglett - CGC MINT 9",
+          "bids": 21,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-10-05",
           "psa": 9,
@@ -13943,6 +14239,27 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-10-12",
+          "psa": 9,
+          "usd": 102,
+          "twd": 3253,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-53-magnemite-psa-mint-9psycv",
+          "listed": 102,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-53-magnemite-psa-mint-9psycv",
+          "sourceId": "GOLD-202609-2313-5020-13094e7d-24c6-412a-a9f5-de3d752d039d",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #53 Magnemite - PSA MINT 9",
+          "bids": 26,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-02",
           "psa": 9,
           "usd": 121.38,
@@ -14105,7 +14422,29 @@
       "dex": 59,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-11-02",
+          "psa": 9,
+          "usd": 70,
+          "twd": 2275,
+          "company": "CGC",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-59-poliwag-first-edition-cgc-mint-9ftt8a",
+          "listed": 70,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-59-poliwag-first-edition-cgc-mint-9ftt8a",
+          "sourceId": "GOLD-202610-1420-4802-878515e6-5de6-463b-81d2-5038d3ef09f9",
+          "title": "2000 Pokemon Chinese 1st Edition Base Set #59 Poliwag - CGC MINT 9",
+          "bids": 3,
+          "currency": "USD",
+          "fxRate": 32.5,
+          "fxDate": "2026-11-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
     },
     "ponyta": {
       "cardNo": 60,
@@ -14181,7 +14520,29 @@
       "dex": 62,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-10-12",
+          "psa": 10,
+          "usd": 134.2,
+          "twd": 4280,
+          "company": "CGC",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-62-sandshrew-cgc-gem-mint-10rok7j",
+          "listed": 134.2,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-62-sandshrew-cgc-gem-mint-10rok7j",
+          "sourceId": "GOLD-202609-2220-3109-86137a50-80f8-4653-b91f-9400a2c51e15",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #62 Sandshrew - CGC GEM MINT 10",
+          "bids": 26,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
     },
     "starmie": {
       "cardNo": 64,
@@ -14215,6 +14576,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-10-12",
+          "psa": 10,
+          "usd": 134.2,
+          "twd": 4280,
+          "company": "CGC",
+          "source": "Goldin",
+          "url": "https://goldin.co/item/2000-pokemon-chinese-base-set-1st-edition-66-tangela-cgc-gem-mint-10zdnwg",
+          "listed": 134.2,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "goldin",
+          "itemId": "2000-pokemon-chinese-base-set-1st-edition-66-tangela-cgc-gem-mint-10zdnwg",
+          "sourceId": "GOLD-202609-2316-2136-7aee808e-707d-40a1-83f8-83c426ed38f9",
+          "title": "2000 Pokemon Chinese Base Set 1st Edition #66 Tangela - CGC GEM MINT 10",
+          "bids": 29,
+          "currency": "USD",
+          "fxRate": 31.889,
+          "fxDate": "2026-10-12",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-10-02",
           "psa": 9,
@@ -14359,15 +14741,15 @@
     }
   },
   "apifySync": {
-    "lastSuccessfulAt": "2026-12-01T01:05:50.807Z",
+    "lastSuccessfulAt": "2026-12-01T03:26:15.438Z",
     "runId": "1EcXNQ923BV8BO1SH",
     "query": "CHINESE 2000 1ST",
     "received": 200,
-    "inserted": 51,
+    "inserted": 18,
     "skipped": {
+      "duplicate": 69,
       "unmatched_card": 37,
-      "duplicate": 7,
-      "unparsed_grade": 102,
+      "unparsed_grade": 73,
       "non_usd": 3
     }
   }
