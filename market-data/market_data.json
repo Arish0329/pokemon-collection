@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-02T01:30:01.000Z",
-  "recordCount": 1219,
+  "recordCount": 1268,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -11437,6 +11437,23 @@
           "itemId": "267799088320",
           "sourceId": "EBAY-v1|267799088320|0",
           "title": "2000 Pokemon WOTC Base Set Squirtle 1st Edition #63/102 Chinese 40 HP"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 86,
+          "twd": 2833,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 86,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ],
       "cardNo": 63,
@@ -12376,6 +12393,23 @@
           "listed": 690,
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 7,
+          "usd": 52,
+          "twd": 1713,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 52,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ],
       "cardNo": 46,
@@ -12941,6 +12975,23 @@
           "fxRate": 31.879,
           "fxDate": "2026-10-09",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 70,
+          "twd": 2306,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 70,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ],
       "cardNo": 42,
@@ -13692,6 +13743,23 @@
           "fxRate": 31.889,
           "fxDate": "2026-10-12",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-30",
+          "psa": "RAW",
+          "usd": 69.5,
+          "twd": 2290,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 69.5,
+          "saleType": "Best Offer",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.951,
+          "fxDate": "2026-11-30",
+          "rateBasis": "Existing USD/TWD rate for 2026-11-30"
         }
       ]
     },
@@ -13829,6 +13897,23 @@
           "fxRate": 31.876,
           "fxDate": "2026-10-04",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 8,
+          "usd": 49,
+          "twd": 1614,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 49,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -13841,7 +13926,25 @@
       "dex": 31,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 48,
+          "twd": 1581,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 48,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
     },
     "kadabra": {
       "cardNo": 32,
@@ -13945,6 +14048,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 41,
+          "twd": 1351,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 41,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -14049,6 +14169,23 @@
           "fxRate": 31.876,
           "fxDate": "2026-10-04",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 120,
+          "twd": 3953,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 120,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -14212,6 +14349,23 @@
           "fxRate": 31.889,
           "fxDate": "2026-10-12",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 76,
+          "twd": 2504,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 76,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -14299,7 +14453,25 @@
       "dex": 40,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 26,
+          "twd": 856,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 26,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
     },
     "seel": {
       "cardNo": 41,
@@ -14474,6 +14646,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 90,
+          "twd": 2965,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 90,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -14528,6 +14717,23 @@
           "itemId": "2000-pokemon-chinese-base-set-1st-edition-45-caterpie-psa-gem-mt-10mh7l6",
           "sourceId": "GOLD-202609-2313-5021-581744eb-a7b8-4f77-8652-34c74ab7cd24",
           "title": "2000 Pokemon Chinese Base Set 1st Edition #45 Caterpie - PSA GEM MT 10"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 7.5,
+          "usd": 25,
+          "twd": 824,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 25,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -14750,6 +14956,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 110,
+          "twd": 3624,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 110,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -14762,7 +14985,25 @@
       "dex": 49,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 126,
+          "twd": 4151,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 126,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
     },
     "gastly": {
       "cardNo": 50,
@@ -14849,6 +15090,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 64,
+          "twd": 2108,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 64,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -15067,6 +15325,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 79,
+          "twd": 2602,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 79,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -15192,6 +15467,23 @@
           "fxRate": 31.901,
           "fxDate": "2026-10-02",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 64,
+          "twd": 2108,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 64,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -15242,6 +15534,23 @@
           "fxRate": 31.879,
           "fxDate": "2026-10-09",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 102,
+          "twd": 3360,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 102,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -15313,6 +15622,40 @@
           "fxRate": 31.879,
           "fxDate": "2026-10-09",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-11-30",
+          "psa": "RAW",
+          "usd": 36.9,
+          "twd": 1216,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 36.9,
+          "saleType": "Best Offer",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.951,
+          "fxDate": "2026-11-30",
+          "rateBasis": "Existing USD/TWD rate for 2026-11-30"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 100,
+          "twd": 3294,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 100,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -15401,6 +15744,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 7.5,
+          "usd": 37,
+          "twd": 1219,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 37,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -15648,6 +16008,23 @@
           "fxRate": 31.879,
           "fxDate": "2026-10-09",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 28,
+          "twd": 922,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 28,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -15715,6 +16092,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 8.5,
+          "usd": 34,
+          "twd": 1120,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 34,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16017,6 +16411,23 @@
           "fxRate": 31.879,
           "fxDate": "2026-10-09",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 35,
+          "twd": 1153,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 35,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16084,6 +16495,23 @@
           "fxRate": 31.879,
           "fxDate": "2026-10-09",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 131,
+          "twd": 4315,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 131,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16298,6 +16726,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 8.5,
+          "usd": 17,
+          "twd": 560,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 17,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16346,6 +16791,23 @@
           "itemId": "2000-pokemon-chinese-base-set-1st-edition-74-item-finder-psa-mint-9g4ozl",
           "sourceId": "GOLD-202609-2316-2136-f20d6a98-8bbc-43ca-8f4b-f4f7364d050f",
           "title": "2000 Pokemon Chinese Base Set 1st Edition #74 Item Finder - PSA MINT 9"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 7.5,
+          "usd": 35,
+          "twd": 1153,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 35,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16417,6 +16879,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 29,
+          "twd": 955,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 29,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16444,6 +16923,23 @@
           "fxRate": 32.864,
           "fxDate": "2026-11-08",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 31,
+          "twd": 1021,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 31,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16488,6 +16984,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 31,
+          "twd": 1021,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 31,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16532,6 +17045,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 76,
+          "twd": 2504,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 76,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16750,6 +17280,40 @@
           "fxRate": 32.1224,
           "fxDate": "2026-10-12",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-11-30",
+          "psa": "RAW",
+          "usd": 33.6,
+          "twd": 1107,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 33.6,
+          "saleType": "Best Offer",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.951,
+          "fxDate": "2026-11-30",
+          "rateBasis": "Existing USD/TWD rate for 2026-11-30"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 7,
+          "usd": 32,
+          "twd": 1054,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 32,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16781,6 +17345,23 @@
           "itemId": "2000-pokemon-chinese-base-set-1st-edition-78-scoop-up-psa-gem-mt-10x2rta",
           "sourceId": "GOLD-202609-2316-2138-8507db71-0035-4878-b2ab-490109030e27",
           "title": "2000 Pokemon Chinese Base Set 1st Edition #78 Scoop Up - PSA GEM MT 10"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 209,
+          "twd": 6885,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 209,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16812,6 +17393,23 @@
           "itemId": "2000-pokemon-chinese-base-set-1st-edition-88-professor-oak-psa-mint-9fh255",
           "sourceId": "GOLD-202609-2316-2136-43bbcbf7-108c-4205-89d2-930c833320f7",
           "title": "2000 Pokemon Chinese Base Set 1st Edition #88 Professor Oak - PSA MINT 9"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 8.5,
+          "usd": 53,
+          "twd": 1746,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 53,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16860,6 +17458,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9.5,
+          "usd": 36,
+          "twd": 1186,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 36,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16908,6 +17523,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 19,
+          "twd": 626,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 19,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -16935,6 +17567,23 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 8.5,
+          "usd": 23,
+          "twd": 758,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 23,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     },
@@ -17006,6 +17655,313 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 96,
+          "twd": 3162,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 96,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
+    },
+    "defender": {
+      "cardNo": 80,
+      "pokedexNo": null,
+      "zh": "傷害預防",
+      "en": "Defender",
+      "dex": null,
+      "icon": "images/080.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-30",
+          "psa": "RAW",
+          "usd": 44.5,
+          "twd": 1466,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 44.5,
+          "saleType": "Best Offer",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.951,
+          "fxDate": "2026-11-30",
+          "rateBasis": "Existing USD/TWD rate for 2026-11-30"
+        }
+      ]
+    },
+    "computer_search": {
+      "cardNo": 71,
+      "pokedexNo": null,
+      "zh": "電腦通信",
+      "en": "Computer Search",
+      "dex": null,
+      "icon": "images/071.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 8,
+          "usd": 40,
+          "twd": 1318,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 40,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
+    },
+    "imposter_professor_oak": {
+      "cardNo": 73,
+      "pokedexNo": null,
+      "zh": "冒牌的大木博士",
+      "en": "Imposter Professor Oak",
+      "dex": null,
+      "icon": "images/073.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 96,
+          "twd": 3162,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 96,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
+    },
+    "water_energy": {
+      "cardNo": 102,
+      "pokedexNo": null,
+      "zh": "水能量",
+      "en": "Water Energy",
+      "dex": null,
+      "icon": "images/102.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 6,
+          "usd": 59,
+          "twd": 1944,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 59,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
+    },
+    "energy_retrieval": {
+      "cardNo": 81,
+      "pokedexNo": null,
+      "zh": "能量回收",
+      "en": "Energy Retrieval",
+      "dex": null,
+      "icon": "images/081.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 7,
+          "usd": 17,
+          "twd": 560,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 17,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
+    },
+    "pokemon_flute": {
+      "cardNo": 86,
+      "pokedexNo": null,
+      "zh": "神奇寶貝笛子",
+      "en": "Pokemon Flute",
+      "dex": null,
+      "icon": "images/086.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 18,
+          "twd": 593,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 18,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
+    },
+    "super_energy_removal": {
+      "cardNo": 79,
+      "pokedexNo": null,
+      "zh": "超級能量消除",
+      "en": "Super Energy Removal",
+      "dex": null,
+      "icon": "images/079.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 38,
+          "twd": 1252,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 38,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
+    },
+    "revive": {
+      "cardNo": 89,
+      "pokedexNo": null,
+      "zh": "更生劑",
+      "en": "Revive",
+      "dex": null,
+      "icon": "images/089.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 43,
+          "twd": 1417,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 43,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
+    },
+    "maintenance": {
+      "cardNo": 83,
+      "pokedexNo": null,
+      "zh": "維修",
+      "en": "Maintenance",
+      "dex": null,
+      "icon": "images/083.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 24,
+          "twd": 791,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 24,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        }
+      ]
+    },
+    "energy_removal": {
+      "cardNo": 92,
+      "pokedexNo": null,
+      "zh": "能量削減",
+      "en": "Energy Removal",
+      "dex": null,
+      "icon": "images/092.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 8.5,
+          "usd": 19,
+          "twd": 626,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 19,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         }
       ]
     }
