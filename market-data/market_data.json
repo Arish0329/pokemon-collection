@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T01:30:01.000Z",
-  "recordCount": 1295,
+  "generatedAt": "2026-12-02T04:15:58.851Z",
+  "recordCount": 1401,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -114,6 +114,27 @@
           "listed": 199,
           "saleType": "Buy Now",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-09-17",
+          "psa": "RAW",
+          "usd": 199.99,
+          "twd": 6376,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 199.99,
+          "saleType": "Best Offer",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 POKEMON CHINESE DRAGONAIR #18 BASE SET 1ST EDITION",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.88,
+          "fxDate": "2026-09-17",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         },
         {
           "date": "2026-08-11",
@@ -610,6 +631,32 @@
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
         },
         {
+          "date": "2026-10-01",
+          "psa": 9,
+          "usd": 90.59,
+          "twd": 2891,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 90.59,
+          "saleType": "Best Offer (displayed price; accepted amount unknown)",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon CHINESE 1st Edition Base Set Arcanine 23/102 CGC 9 MINT",
+          "bids": null,
+          "currency": "EUR",
+          "fxRate": 31.9188,
+          "fxDate": "2026-10-01",
+          "rateBasis": "Frankfurter blended historical reference; direct EUR/TWD for TWD and EUR/USD for USD equivalent",
+          "originalAmount": 79.99,
+          "originalCurrency": "EUR",
+          "eurTwdRate": 36.148,
+          "eurUsdRate": 1.1325,
+          "actualPriceKnown": false
+        },
+        {
           "date": "2026-09-25",
           "psa": 9,
           "usd": 152.5,
@@ -684,6 +731,21 @@
           "listed": 76.8,
           "saleType": "Auction",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-10-26",
+          "psa": 10,
+          "usd": 1499,
+          "twd": 48728,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 1499,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.507,
+          "fxDate": "2026-10-26",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ],
       "cardNo": 23,
@@ -1089,6 +1151,21 @@
           "listed": 39,
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
+        },
+        {
+          "date": "2026-10-17",
+          "psa": 1,
+          "usd": 200,
+          "twd": 6461,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 200,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.305,
+          "fxDate": "2026-10-17",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ],
       "cardNo": 12,
@@ -3684,6 +3761,21 @@
           "listed": 29,
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
+        },
+        {
+          "date": "2026-11-09",
+          "psa": 8.5,
+          "usd": 799,
+          "twd": 26227,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 799,
+          "saleType": "Best Offer Accepted",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.825,
+          "fxDate": "2026-11-09",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ],
       "cardNo": 16,
@@ -4718,6 +4810,27 @@
           "origin": "user_provided"
         },
         {
+          "date": "2026-09-26",
+          "psa": "RAW",
+          "usd": 179,
+          "twd": 5691,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 179,
+          "saleType": "Best Offer",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pikachu 58/102 1st Edition Base Set Chinese Pokemon Card",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.794,
+          "fxDate": "2026-09-26",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
           "date": "2026-09-05",
           "psa": 8.5,
           "usd": 306,
@@ -5652,6 +5765,21 @@
           "listed": null,
           "saleType": "",
           "origin": "price_history.csv"
+        },
+        {
+          "date": "2026-10-25",
+          "psa": 10,
+          "usd": 1376,
+          "twd": 44743,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 1376,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-25",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ],
       "cardNo": 58,
@@ -6179,6 +6307,21 @@
           "listed": 12.25,
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
+        },
+        {
+          "date": "2026-10-09",
+          "psa": 8.5,
+          "usd": 399,
+          "twd": 12720,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 399,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 31.879,
+          "fxDate": "2026-10-09",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ],
       "cardNo": 9,
@@ -6257,6 +6400,27 @@
           "listed": 3799.99,
           "saleType": "Best Offer Accepted",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-09-16",
+          "psa": 4,
+          "usd": 3799.99,
+          "twd": 120855,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 3799.99,
+          "saleType": "Best Offer Accepted",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese 1st Edition Charizard Holo #4 PSA 4 Base Set Rare",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.804,
+          "fxDate": "2026-09-16",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         },
         {
           "date": "2026-09-09",
@@ -9301,6 +9465,21 @@
           "listed": 51,
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
+        },
+        {
+          "date": "2026-10-11",
+          "psa": 9,
+          "usd": 2024,
+          "twd": 64531,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 2024,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 31.883,
+          "fxDate": "2026-10-11",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ],
       "cardNo": 11,
@@ -9379,6 +9558,27 @@
           "fxRate": 31.889,
           "fxDate": "2026-10-12",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-09-27",
+          "psa": 6,
+          "usd": 499,
+          "twd": 15859,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 499,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "CGC 6 Raichu 14/102 Base Set 1st Edition Holo T. Chinese Pokemon Card",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.781,
+          "fxDate": "2026-09-27",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         },
         {
           "date": "2026-06-07",
@@ -10444,6 +10644,21 @@
           "listed": 51,
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
+        },
+        {
+          "date": "2026-10-10",
+          "psa": "RAW",
+          "usd": 102.5,
+          "twd": 3268,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 102.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 31.881,
+          "fxDate": "2026-10-10",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ],
       "cardNo": 7,
@@ -11044,6 +11259,21 @@
           "listed": 26.87,
           "saleType": "Auction",
           "origin": "combined_graded.xlsx"
+        },
+        {
+          "date": "2026-10-08",
+          "psa": 9,
+          "usd": 699,
+          "twd": 22272,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 699,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 31.862,
+          "fxDate": "2026-10-08",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ],
       "cardNo": 13,
@@ -11994,6 +12224,27 @@
           "listed": 171,
           "saleType": "Auction",
           "origin": "user_provided"
+        },
+        {
+          "date": "2026-09-12",
+          "psa": 9,
+          "usd": 209.99,
+          "twd": 6641,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 209.99,
+          "saleType": "Best Offer Accepted",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "CGC 9 Charmander Base Set 1st Edition Chinese 2000 46/102 Pokemon TCG",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.626,
+          "fxDate": "2026-09-12",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         },
         {
           "date": "2026-08-31",
@@ -13509,6 +13760,74 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-10-01",
+          "psa": 9,
+          "usd": 67.94,
+          "twd": 2169,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 67.94,
+          "saleType": "Best Offer (displayed price; accepted amount unknown)",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon CHINESE 1st Edition Base Set Dewgong 25/102 CGC 9 MINT",
+          "bids": null,
+          "currency": "EUR",
+          "fxRate": 31.9188,
+          "fxDate": "2026-10-01",
+          "rateBasis": "Frankfurter blended historical reference; direct EUR/TWD for TWD and EUR/USD for USD equivalent",
+          "originalAmount": 59.99,
+          "originalCurrency": "EUR",
+          "eurTwdRate": 36.148,
+          "eurUsdRate": 1.1325,
+          "actualPriceKnown": false
+        },
+        {
+          "date": "2026-09-16",
+          "psa": "RAW",
+          "usd": 48,
+          "twd": 1527,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 48,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Dewgong 25/102 First 1st Edition Base Set WOTC",
+          "bids": 19,
+          "currency": "USD",
+          "fxRate": 31.804,
+          "fxDate": "2026-09-16",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-09-04",
+          "psa": "RAW",
+          "usd": 37,
+          "twd": 1172,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 37,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Dewgong 25/102 First 1st Edition Base Set WOTC",
+          "bids": 7,
+          "currency": "USD",
+          "fxRate": 31.684,
+          "fxDate": "2026-09-04",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
           "date": "2026-05-25",
           "psa": 9,
           "usd": 31.2,
@@ -13523,6 +13842,21 @@
           "fxRate": 32.3,
           "fxDate": "2026-05-25",
           "rateBasis": "Project historical fallback USD/TWD rate 32.3"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 399,
+          "twd": 12974,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 399,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ],
       "cardNo": 25,
@@ -13794,6 +14128,27 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-09-04",
+          "psa": "RAW",
+          "usd": 20.5,
+          "twd": 650,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 20.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Dratini 26/102 First 1st Edition Base Set WOTC",
+          "bids": 7,
+          "currency": "USD",
+          "fxRate": 31.684,
+          "fxDate": "2026-09-04",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
           "date": "2026-03-02",
           "psa": 9,
           "usd": 32.4,
@@ -13808,6 +14163,21 @@
           "fxRate": 32.3,
           "fxDate": "2026-03-02",
           "rateBasis": "Project historical fallback USD/TWD rate 32.3"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 499,
+          "twd": 16226,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 499,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -13862,6 +14232,42 @@
           "fxRate": 31.895,
           "fxDate": "2026-10-03",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-09-04",
+          "psa": "RAW",
+          "usd": 28,
+          "twd": 887,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 28,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Farfetch'd 27/102 First 1st Edition Base Set WOTC",
+          "bids": 10,
+          "currency": "USD",
+          "fxRate": 31.684,
+          "fxDate": "2026-09-04",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 499,
+          "twd": 16226,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 499,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -13994,6 +14400,21 @@
           "fxRate": 31.431,
           "fxDate": "2025-12-01",
           "rateBasis": "Existing price_history.csv rate for date 2025-12-01"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 214.37,
+          "twd": 7056,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 214.37,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -14023,6 +14444,78 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-09-10",
+          "psa": "RAW",
+          "usd": 57.9,
+          "twd": 1826,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 57.9,
+          "saleType": "Best Offer",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Jynx #31 1st Edition Base Set Chinese Pokemon Card",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.542,
+          "fxDate": "2026-09-10",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-09-04",
+          "psa": "RAW",
+          "usd": 21.5,
+          "twd": 681,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 21.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Jynx 31/102 First 1st Edition Base Set WOTC",
+          "bids": 6,
+          "currency": "USD",
+          "fxRate": 31.684,
+          "fxDate": "2026-09-04",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 151,
+          "twd": 4971,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 151,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 499,
+          "twd": 16226,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 499,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -14177,6 +14670,52 @@
           "fxRate": 32.3,
           "fxDate": "2025-12-29",
           "rateBasis": "Existing price_history.csv rate for date 2025-12-29"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 154.13,
+          "twd": 5074,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 154.13,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-11",
+          "psa": "RAW",
+          "usd": 64.9,
+          "twd": 2134,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 64.9,
+          "saleType": "Best Offer (displayed price; accepted amount unknown)",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.882,
+          "fxDate": "2026-11-11",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD",
+          "actualPriceKnown": false
+        },
+        {
+          "date": "2026-10-26",
+          "psa": 9,
+          "usd": 150,
+          "twd": 4876,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 150,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.507,
+          "fxDate": "2026-10-26",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -14190,6 +14729,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-10-07",
+          "psa": "RAW",
+          "usd": 16.51,
+          "twd": 533,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 16.51,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 3,
+          "currency": "USD",
+          "fxRate": 32.3028,
+          "fxDate": "2026-10-07",
+          "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
         {
           "date": "2026-10-02",
           "psa": 9,
@@ -14212,21 +14768,40 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
-          "date": "2026-10-07",
+          "date": "2026-09-04",
           "psa": "RAW",
-          "usd": 16.51,
-          "twd": 533,
+          "usd": 20,
+          "twd": 634,
           "company": "RAW",
           "source": "eBay",
           "url": "",
-          "listed": 16.51,
+          "listed": 20,
           "saleType": "Auction",
-          "origin": "user_screenshot",
-          "bids": 3,
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Kakuna 33/102 First 1st Edition Base Set WOTC",
+          "bids": 4,
           "currency": "USD",
-          "fxRate": 32.3028,
-          "fxDate": "2026-10-07",
-          "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+          "fxRate": 31.684,
+          "fxDate": "2026-09-04",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 299,
+          "twd": 9723,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 299,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -14300,6 +14875,27 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-09-07",
+          "psa": 9,
+          "usd": 125,
+          "twd": 3951,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 125,
+          "saleType": "Best Offer Accepted",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Machoke Chinese Base Set 1st Edition PSA 9 (4045) 34/102",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.606,
+          "fxDate": "2026-09-07",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
           "date": "2026-05-25",
           "psa": 9,
           "usd": 45.6,
@@ -14314,6 +14910,21 @@
           "fxRate": 32.3,
           "fxDate": "2026-05-25",
           "rateBasis": "Project historical fallback USD/TWD rate 32.3"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 499,
+          "twd": 16226,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 499,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -14425,6 +15036,53 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-10-01",
+          "psa": 10,
+          "usd": 113.24,
+          "twd": 3614,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 113.24,
+          "saleType": "Best Offer (displayed price; accepted amount unknown)",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon CHINESE 1st Edition Base Set Magmar 36/102 CGC 10 GEM MINT",
+          "bids": null,
+          "currency": "EUR",
+          "fxRate": 31.9188,
+          "fxDate": "2026-10-01",
+          "rateBasis": "Frankfurter blended historical reference; direct EUR/TWD for TWD and EUR/USD for USD equivalent",
+          "originalAmount": 99.99,
+          "originalCurrency": "EUR",
+          "eurTwdRate": 36.148,
+          "eurUsdRate": 1.1325,
+          "actualPriceKnown": false
+        },
+        {
+          "date": "2026-09-26",
+          "psa": 9,
+          "usd": 130,
+          "twd": 4133,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 130,
+          "saleType": "Best Offer Accepted",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Magmar Chinese Base Set 1st Edition PSA 9 (4043) 36/102",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.794,
+          "fxDate": "2026-09-26",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
           "date": "2026-01-05",
           "psa": 10,
           "usd": 48,
@@ -14439,6 +15097,37 @@
           "fxRate": 32.3,
           "fxDate": "2026-01-05",
           "rateBasis": "Existing price_history.csv rate for date 2026-01-05"
+        },
+        {
+          "date": "2026-11-17",
+          "psa": "RAW",
+          "usd": 59.9,
+          "twd": 1973,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 59.9,
+          "saleType": "Best Offer (displayed price; accepted amount unknown)",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.938,
+          "fxDate": "2026-11-17",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD",
+          "actualPriceKnown": false
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 499,
+          "twd": 16226,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 499,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -14526,6 +15215,21 @@
           "fxRate": 31.431,
           "fxDate": "2025-12-01",
           "rateBasis": "Existing price_history.csv rate for date 2025-12-01"
+        },
+        {
+          "date": "2026-12-01",
+          "psa": 9,
+          "usd": 42.16,
+          "twd": 1387,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 42.16,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.908,
+          "fxDate": "2026-12-01",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -14555,6 +15259,27 @@
           "fxRate": 32.3028,
           "fxDate": "2026-10-07",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-09-04",
+          "psa": "RAW",
+          "usd": 31,
+          "twd": 982,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 31,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Poliwhirl 38/102 First 1st Edition Base Set WOTC",
+          "bids": 6,
+          "currency": "USD",
+          "fxRate": 31.684,
+          "fxDate": "2026-09-04",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         }
       ]
     },
@@ -14630,6 +15355,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 139.19,
+          "twd": 4582,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 139.19,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -14682,6 +15422,32 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-10-01",
+          "psa": 9,
+          "usd": 56.61,
+          "twd": 1807,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 56.61,
+          "saleType": "Best Offer (displayed price; accepted amount unknown)",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon CHINESE 1st Edition Base Set Seel 41/102 CGC 9 MINT",
+          "bids": null,
+          "currency": "EUR",
+          "fxRate": 31.9188,
+          "fxDate": "2026-10-01",
+          "rateBasis": "Frankfurter blended historical reference; direct EUR/TWD for TWD and EUR/USD for USD equivalent",
+          "originalAmount": 49.99,
+          "originalCurrency": "EUR",
+          "eurTwdRate": 36.148,
+          "eurUsdRate": 1.1325,
+          "actualPriceKnown": false
+        },
+        {
           "date": "2026-04-06",
           "psa": 9,
           "usd": 19.2,
@@ -14696,6 +15462,36 @@
           "fxRate": 32.3,
           "fxDate": "2026-04-06",
           "rateBasis": "Existing price_history.csv rate for date 2026-04-06"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 116.95,
+          "twd": 3850,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 116.95,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 499,
+          "twd": 16226,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 499,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -14709,6 +15505,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 10,
+          "usd": 90,
+          "twd": 2965,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 90,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
         {
           "date": "2026-11-18",
           "psa": 10,
@@ -14736,6 +15549,23 @@
           "usd": 72,
           "twd": 2341,
           "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 72,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 13,
+          "currency": "USD",
+          "fxRate": 32.507,
+          "fxDate": "2026-10-26",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-26",
+          "psa": 10,
+          "usd": 72,
+          "twd": 2341,
+          "company": "CGC",
           "source": "Fanatics",
           "url": "https://www.fanaticscollect.com/weekly/0cb455d4-c719-11f1-bb28-0a58a9feac02",
           "listed": 72,
@@ -14752,21 +15582,21 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
-          "date": "2026-10-26",
-          "psa": 10,
-          "usd": 72,
-          "twd": 2341,
-          "company": "CGC",
+          "date": "2026-10-22",
+          "psa": "RAW",
+          "usd": 9.89,
+          "twd": 321,
+          "company": "RAW",
           "source": "eBay",
           "url": "",
-          "listed": 72,
+          "listed": 9.89,
           "saleType": "Auction",
           "origin": "user_screenshot",
-          "bids": 13,
+          "bids": 2,
           "currency": "USD",
-          "fxRate": 32.507,
-          "fxDate": "2026-10-26",
-          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+          "fxRate": 32.4378,
+          "fxDate": "2026-10-22",
+          "rateBasis": "Existing price_history.csv USD/TWD reference rate"
         },
         {
           "date": "2026-10-12",
@@ -14807,38 +15637,40 @@
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
         },
         {
-          "date": "2026-10-22",
-          "psa": "RAW",
-          "usd": 9.89,
-          "twd": 321,
-          "company": "RAW",
+          "date": "2026-09-20",
+          "psa": 9,
+          "usd": 60,
+          "twd": 1910,
+          "company": "CGC",
           "source": "eBay",
           "url": "",
-          "listed": 9.89,
+          "listed": 60,
           "saleType": "Auction",
-          "origin": "user_screenshot",
-          "bids": 2,
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "Pokemon Abra Base Set 1st Edition 43/102 T. Chinese CGC 9 Mint",
+          "bids": 11,
           "currency": "USD",
-          "fxRate": 32.4378,
-          "fxDate": "2026-10-22",
-          "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+          "fxRate": 31.826,
+          "fxDate": "2026-09-20",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         },
         {
-          "date": "2026-11-19",
-          "psa": 10,
-          "usd": 90,
-          "twd": 2965,
-          "company": "CGC",
-          "source": "ALT",
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 178.95,
+          "twd": 5891,
+          "company": "PSA",
+          "source": "eBay",
           "url": "",
-          "listed": 90,
+          "listed": 178.95,
           "saleType": "Auction",
-          "origin": "user_screenshot",
-          "bids": null,
-          "currency": "USD",
-          "fxRate": 32.942,
-          "fxDate": "2026-11-19",
-          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -15181,6 +16013,36 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-29",
+          "psa": "RAW",
+          "usd": 9.99,
+          "twd": 329,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 9.99,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.973,
+          "fxDate": "2026-11-29",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-27",
+          "psa": 9,
+          "usd": 113.73,
+          "twd": 3750,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 113.73,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.971,
+          "fxDate": "2026-11-27",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -15210,6 +16072,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-10-18",
+          "psa": 8,
+          "usd": 22.5,
+          "twd": 727,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 22.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.316,
+          "fxDate": "2026-10-18",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -15317,6 +16194,32 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-10-01",
+          "psa": 9,
+          "usd": 67.94,
+          "twd": 2169,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 67.94,
+          "saleType": "Best Offer (displayed price; accepted amount unknown)",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon CHINESE 1st Edition Base Set Gastly 50/102 CGC 9 MINT",
+          "bids": null,
+          "currency": "EUR",
+          "fxRate": 31.9188,
+          "fxDate": "2026-10-01",
+          "rateBasis": "Frankfurter blended historical reference; direct EUR/TWD for TWD and EUR/USD for USD equivalent",
+          "originalAmount": 59.99,
+          "originalCurrency": "EUR",
+          "eurTwdRate": 36.148,
+          "eurUsdRate": 1.1325,
+          "actualPriceKnown": false
+        },
+        {
           "date": "2026-05-25",
           "psa": 9,
           "usd": 37.2,
@@ -15331,6 +16234,21 @@
           "fxRate": 32.3,
           "fxDate": "2026-05-25",
           "rateBasis": "Project historical fallback USD/TWD rate 32.3"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 257.65,
+          "twd": 8480,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 257.65,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -15344,27 +16262,6 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
-        {
-          "date": "2026-09-28",
-          "psa": 9,
-          "usd": 153.5,
-          "twd": 4880,
-          "company": "PSA",
-          "source": "eBay",
-          "url": "https://www.ebay.com/itm/407235936531",
-          "listed": 153.5,
-          "saleType": "Auction",
-          "origin": "apify_130point",
-          "marketplace": "ebay",
-          "itemId": "407235936531",
-          "sourceId": "EBAY-v1|407235936531|0",
-          "title": "2000 POKEMON CHINESE #51 KOFFING 1ST EDITION PSA9",
-          "bids": 25,
-          "currency": "USD",
-          "fxRate": 31.79,
-          "fxDate": "2026-09-28",
-          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
-        },
         {
           "date": "2026-10-12",
           "psa": 10,
@@ -15419,6 +16316,63 @@
           "fxRate": 32.0244,
           "fxDate": "2026-10-06",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-09-28",
+          "psa": 9,
+          "usd": 153.5,
+          "twd": 4880,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/407235936531",
+          "listed": 153.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "407235936531",
+          "sourceId": "EBAY-v1|407235936531|0",
+          "title": "2000 POKEMON CHINESE #51 KOFFING 1ST EDITION PSA9",
+          "bids": 25,
+          "currency": "USD",
+          "fxRate": 31.79,
+          "fxDate": "2026-09-28",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-09-04",
+          "psa": "RAW",
+          "usd": 15.5,
+          "twd": 491,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 15.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Koffing 51/102 First 1st Edition Base Set WOTC",
+          "bids": 5,
+          "currency": "USD",
+          "fxRate": 31.684,
+          "fxDate": "2026-09-04",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 111.5,
+          "twd": 3670,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 111.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -15566,6 +16520,36 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 225.5,
+          "twd": 7424,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 225.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-13",
+          "psa": "RAW",
+          "usd": 6.2,
+          "twd": 204,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 6.2,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.959,
+          "fxDate": "2026-11-13",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -15622,6 +16606,53 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-10-01",
+          "psa": 9,
+          "usd": 45.29,
+          "twd": 1446,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 45.29,
+          "saleType": "Best Offer (displayed price; accepted amount unknown)",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon CHINESE 1st Edition Base Set Magnemite 53/102 CGC 9 MINT",
+          "bids": null,
+          "currency": "EUR",
+          "fxRate": 31.9188,
+          "fxDate": "2026-10-01",
+          "rateBasis": "Frankfurter blended historical reference; direct EUR/TWD for TWD and EUR/USD for USD equivalent",
+          "originalAmount": 39.99,
+          "originalCurrency": "EUR",
+          "eurTwdRate": 36.148,
+          "eurUsdRate": 1.1325,
+          "actualPriceKnown": false
+        },
+        {
+          "date": "2026-09-04",
+          "psa": "RAW",
+          "usd": 15.5,
+          "twd": 491,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 15.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Magnemite 53/102 First 1st Edition Base Set WOTC",
+          "bids": 5,
+          "currency": "USD",
+          "fxRate": 31.684,
+          "fxDate": "2026-09-04",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
           "date": "2026-04-06",
           "psa": 9,
           "usd": 19.2,
@@ -15636,6 +16667,21 @@
           "fxRate": 32.3,
           "fxDate": "2026-04-06",
           "rateBasis": "Existing price_history.csv rate for date 2026-04-06"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 102.5,
+          "twd": 3374,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 102.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -15726,6 +16772,27 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-09-04",
+          "psa": "RAW",
+          "usd": 13.5,
+          "twd": 428,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 13.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Metapod 54/102 First 1st Edition Base Set WOTC",
+          "bids": 2,
+          "currency": "USD",
+          "fxRate": 31.684,
+          "fxDate": "2026-09-04",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
           "date": "2026-02-09",
           "psa": 8,
           "usd": 13.2,
@@ -15740,6 +16807,21 @@
           "fxRate": 32.3,
           "fxDate": "2026-02-09",
           "rateBasis": "Existing price_history.csv rate for date 2026-02-09"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 102.5,
+          "twd": 3374,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 102.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -15807,6 +16889,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 149.15,
+          "twd": 4910,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 149.15,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -15912,6 +17009,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-27",
+          "psa": 9,
+          "usd": 180,
+          "twd": 5935,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 180,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.971,
+          "fxDate": "2026-11-27",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -16033,6 +17145,21 @@
           "fxRate": 31.431,
           "fxDate": "2025-12-01",
           "rateBasis": "Existing price_history.csv rate for date 2025-12-01"
+        },
+        {
+          "date": "2026-11-27",
+          "psa": 9,
+          "usd": 197.5,
+          "twd": 6512,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 197.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.971,
+          "fxDate": "2026-11-27",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -16087,6 +17214,78 @@
           "itemId": "2000-pokemon-chinese-base-set-1st-edition-59-poliwag-psa-gem-mt-103zfw8",
           "sourceId": "GOLD-202609-2220-3109-4153f090-2382-48d1-9b48-e3682db139d3",
           "title": "2000 Pokemon Chinese Base Set 1st Edition #59 Poliwag - PSA GEM MT 10"
+        },
+        {
+          "date": "2026-09-26",
+          "psa": 9,
+          "usd": 120,
+          "twd": 3815,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 120,
+          "saleType": "Best Offer Accepted",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Poliwag Chinese Base Set 1st PSA 9 (4028) 59/102",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 31.794,
+          "fxDate": "2026-09-26",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-09-06",
+          "psa": "RAW",
+          "usd": 18.5,
+          "twd": 586,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 18.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Poliwag 59/102 First 1st Edition Base Set WOTC",
+          "bids": 5,
+          "currency": "USD",
+          "fxRate": 31.671,
+          "fxDate": "2026-09-06",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-11-27",
+          "psa": 9,
+          "usd": 120.5,
+          "twd": 3973,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 120.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.971,
+          "fxDate": "2026-11-27",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-31",
+          "psa": "RAW",
+          "usd": 19.99,
+          "twd": 649,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 19.99,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.484,
+          "fxDate": "2026-10-31",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -16204,6 +17403,36 @@
           "fxRate": 32.3,
           "fxDate": "2026-01-12",
           "rateBasis": "Project historical fallback USD/TWD rate 32.3"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 111.5,
+          "twd": 3670,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 111.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 350,
+          "twd": 11381,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 350,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -16313,6 +17542,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 137.37,
+          "twd": 4521,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 137.37,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -16397,6 +17641,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-27",
+          "psa": 8,
+          "usd": 102.5,
+          "twd": 3380,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 102.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.971,
+          "fxDate": "2026-11-27",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -16543,6 +17802,21 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 123.73,
+          "twd": 4073,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 123.73,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -16766,6 +18040,27 @@
           "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
         },
         {
+          "date": "2026-09-06",
+          "psa": "RAW",
+          "usd": 50,
+          "twd": 1584,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 50,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Voltorb 67/102 First 1st Edition Base Set WOTC",
+          "bids": 8,
+          "currency": "USD",
+          "fxRate": 31.671,
+          "fxDate": "2026-09-06",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
           "date": "2026-03-23",
           "psa": 10,
           "usd": 49.2,
@@ -16780,6 +18075,21 @@
           "fxRate": 32.3,
           "fxDate": "2026-03-23",
           "rateBasis": "Existing price_history.csv rate for date 2026-03-23"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 134.72,
+          "twd": 4434,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 134.72,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -16864,6 +18174,36 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 111.5,
+          "twd": 3670,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 111.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-25",
+          "psa": "RAW",
+          "usd": 34.99,
+          "twd": 1138,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 34.99,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-25",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -16917,6 +18257,23 @@
         },
         {
           "date": "2026-10-09",
+          "psa": "RAW",
+          "usd": 31,
+          "twd": 988,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 31,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 10,
+          "currency": "USD",
+          "fxRate": 31.879,
+          "fxDate": "2026-10-09",
+          "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+        },
+        {
+          "date": "2026-10-09",
           "psa": 8.5,
           "usd": 27.99,
           "twd": 892,
@@ -16958,21 +18315,25 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
-          "date": "2026-10-09",
+          "date": "2026-09-06",
           "psa": "RAW",
-          "usd": 31,
-          "twd": 988,
+          "usd": 26,
+          "twd": 823,
           "company": "RAW",
           "source": "eBay",
           "url": "",
-          "listed": 31,
+          "listed": 26,
           "saleType": "Auction",
-          "origin": "user_screenshot",
-          "bids": 10,
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Weedle 69/102 First 1st Edition Base Set WOTC",
+          "bids": 9,
           "currency": "USD",
-          "fxRate": 31.879,
-          "fxDate": "2026-10-09",
-          "rateBasis": "Existing price_history.csv USD/TWD reference rate for date"
+          "fxRate": 31.671,
+          "fxDate": "2026-09-06",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         }
       ]
     },
@@ -17034,6 +18395,42 @@
           "fxRate": 32.935,
           "fxDate": "2026-11-16",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-09-06",
+          "psa": "RAW",
+          "usd": 36,
+          "twd": 1140,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 36,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Double Colorless Energy 96/102 First 1st Edition Base WOTC",
+          "bids": 8,
+          "currency": "USD",
+          "fxRate": 31.671,
+          "fxDate": "2026-09-06",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-11-27",
+          "psa": 9,
+          "usd": 179.81,
+          "twd": 5929,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 179.81,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.971,
+          "fxDate": "2026-11-27",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -17045,6 +18442,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 8.5,
+          "usd": 17,
+          "twd": 560,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 17,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
         {
           "date": "2026-11-18",
           "psa": 10,
@@ -17080,21 +18494,25 @@
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
         },
         {
-          "date": "2026-11-19",
-          "psa": 8.5,
-          "usd": 17,
-          "twd": 560,
-          "company": "CGC",
-          "source": "ALT",
+          "date": "2026-09-06",
+          "psa": "RAW",
+          "usd": 5,
+          "twd": 158,
+          "company": "RAW",
+          "source": "eBay",
           "url": "",
-          "listed": 17,
+          "listed": 5,
           "saleType": "Auction",
-          "origin": "user_screenshot",
-          "bids": null,
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Fighting Energy 97/102 First 1st Edition Base WOTC",
+          "bids": 1,
           "currency": "USD",
-          "fxRate": 32.942,
-          "fxDate": "2026-11-19",
-          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+          "fxRate": 31.671,
+          "fxDate": "2026-09-06",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         }
       ]
     },
@@ -17187,6 +18605,21 @@
           "fxRate": 32.925,
           "fxDate": "2026-11-18",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 153.5,
+          "twd": 5052,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 153.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -17198,6 +18631,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 29,
+          "twd": 955,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 29,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
         {
           "date": "2026-11-08",
           "psa": "RAW",
@@ -17233,21 +18683,25 @@
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
         },
         {
-          "date": "2026-11-19",
-          "psa": 9,
-          "usd": 29,
-          "twd": 955,
-          "company": "CGC",
-          "source": "ALT",
+          "date": "2026-09-06",
+          "psa": "RAW",
+          "usd": 9.46,
+          "twd": 300,
+          "company": "RAW",
+          "source": "eBay",
           "url": "",
-          "listed": 29,
+          "listed": 9.46,
           "saleType": "Auction",
-          "origin": "user_screenshot",
-          "bids": null,
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Psychic Energy 101/102 First 1st Edition Base WOTC",
+          "bids": 3,
           "currency": "USD",
-          "fxRate": 32.942,
-          "fxDate": "2026-11-19",
-          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+          "fxRate": 31.671,
+          "fxDate": "2026-09-06",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         }
       ]
     },
@@ -17259,6 +18713,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-19",
+          "psa": 9,
+          "usd": 31,
+          "twd": 1021,
+          "company": "CGC",
+          "source": "ALT",
+          "url": "",
+          "listed": 31,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.942,
+          "fxDate": "2026-11-19",
+          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
         {
           "date": "2026-11-08",
           "psa": "RAW",
@@ -17277,21 +18748,25 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-09-03",
           "psa": 9,
-          "usd": 31,
-          "twd": 1021,
+          "usd": 25,
+          "twd": 793,
           "company": "CGC",
-          "source": "ALT",
+          "source": "eBay",
           "url": "",
-          "listed": 31,
-          "saleType": "Auction",
-          "origin": "user_screenshot",
+          "listed": 25,
+          "saleType": "Best Offer Accepted",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Base Set Lightning Energy 100/102 1st Edition CGC 9 Mint",
           "bids": null,
           "currency": "USD",
-          "fxRate": 32.942,
-          "fxDate": "2026-11-19",
-          "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+          "fxRate": 31.733,
+          "fxDate": "2026-09-03",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         }
       ]
     },
@@ -17414,6 +18889,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 141.38,
+          "twd": 4653,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 141.38,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -17525,6 +19015,23 @@
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
+          "date": "2026-10-22",
+          "psa": "RAW",
+          "usd": 23,
+          "twd": 746,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 23,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 3,
+          "currency": "USD",
+          "fxRate": 32.4378,
+          "fxDate": "2026-10-22",
+          "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
           "date": "2026-10-12",
           "psa": 6,
           "usd": 29,
@@ -17546,21 +19053,46 @@
           "title": "2000 Pokemon Chinese Base Set 1st Edition #82 Full Heal - PSA EX-MT 6"
         },
         {
-          "date": "2026-10-22",
+          "date": "2026-09-16",
           "psa": "RAW",
-          "usd": 23,
-          "twd": 746,
+          "usd": 8.5,
+          "twd": 270,
           "company": "RAW",
           "source": "eBay",
           "url": "",
-          "listed": 23,
+          "listed": 8.5,
           "saleType": "Auction",
-          "origin": "user_screenshot",
-          "bids": 3,
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Full Heal 82/102 First 1st Edition Base Set WOTC",
+          "bids": 6,
           "currency": "USD",
-          "fxRate": 32.4378,
-          "fxDate": "2026-10-22",
-          "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+          "fxRate": 31.804,
+          "fxDate": "2026-09-16",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-09-06",
+          "psa": "RAW",
+          "usd": 26,
+          "twd": 823,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 26,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Full Heal 82/102 First 1st Edition Base Set WOTC",
+          "bids": 2,
+          "currency": "USD",
+          "fxRate": 31.671,
+          "fxDate": "2026-09-06",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
         }
       ]
     },
@@ -17605,6 +19137,21 @@
           "fxRate": 32.4378,
           "fxDate": "2026-10-22",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 9.5,
+          "usd": 250,
+          "twd": 8129,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 250,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -17666,6 +19213,36 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 102.5,
+          "twd": 3374,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 102.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-02",
+          "psa": 10,
+          "usd": 350,
+          "twd": 11377,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 350,
+          "saleType": "Best Offer Accepted",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.505,
+          "fxDate": "2026-11-02",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -17730,6 +19307,21 @@
           "fxRate": 31.431,
           "fxDate": "2025-12-01",
           "rateBasis": "Existing price_history.csv rate for date 2025-12-01"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 9.5,
+          "usd": 250,
+          "twd": 8129,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 250,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -17778,6 +19370,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 499,
+          "twd": 16226,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 499,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -17924,6 +19531,21 @@
           "fxRate": 31.431,
           "fxDate": "2025-12-01",
           "rateBasis": "Existing price_history.csv rate for date 2025-12-01"
+        },
+        {
+          "date": "2026-11-23",
+          "psa": 9,
+          "usd": 103.5,
+          "twd": 3407,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 103.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.921,
+          "fxDate": "2026-11-23",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -18012,6 +19634,21 @@
           "fxRate": 32.1,
           "fxDate": "2026-10-14",
           "rateBasis": "Existing price_history.csv USD/TWD reference rate"
+        },
+        {
+          "date": "2026-10-25",
+          "psa": 10,
+          "usd": 150,
+          "twd": 4878,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 150,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-25",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -18072,6 +19709,21 @@
           "fxRate": 31.431,
           "fxDate": "2025-12-01",
           "rateBasis": "Existing price_history.csv rate for date 2025-12-01"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 9,
+          "usd": 199,
+          "twd": 6471,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 199,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -18101,6 +19753,42 @@
           "fxRate": 32.951,
           "fxDate": "2026-11-30",
           "rateBasis": "Existing USD/TWD rate for 2026-11-30"
+        },
+        {
+          "date": "2026-09-06",
+          "psa": "RAW",
+          "usd": 30,
+          "twd": 950,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 30,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Defender 80/102 First 1st Edition Base Set WOTC",
+          "bids": 4,
+          "currency": "USD",
+          "fxRate": 31.671,
+          "fxDate": "2026-09-06",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 250,
+          "twd": 8129,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 250,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -18130,6 +19818,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-22",
+          "psa": 8,
+          "usd": 199,
+          "twd": 6563,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 199,
+          "saleType": "Best Offer Accepted",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.978,
+          "fxDate": "2026-11-22",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -18219,6 +19922,48 @@
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
         },
         {
+          "date": "2026-09-16",
+          "psa": "RAW",
+          "usd": 8.5,
+          "twd": 270,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 8.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Energy Retrieval 81/102 First 1st Edition Base Set WOTC",
+          "bids": 7,
+          "currency": "USD",
+          "fxRate": 31.804,
+          "fxDate": "2026-09-16",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
+          "date": "2026-09-06",
+          "psa": "RAW",
+          "usd": 34,
+          "twd": 1077,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 34,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "marketplace": "ebay",
+          "itemId": "",
+          "sourceId": "",
+          "title": "2000 Pokemon Chinese Energy Retrieval 81/102 First 1st Edition Base Set WOTC",
+          "bids": 4,
+          "currency": "USD",
+          "fxRate": 31.671,
+          "fxDate": "2026-09-06",
+          "rateBasis": "Frankfurter blended historical reference, USD/TWD"
+        },
+        {
           "date": "2025-12-01",
           "psa": 8,
           "usd": 15.6,
@@ -18233,6 +19978,21 @@
           "fxRate": 31.431,
           "fxDate": "2025-12-01",
           "rateBasis": "Existing price_history.csv rate for date 2025-12-01"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 128.5,
+          "twd": 4229,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 128.5,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -18262,6 +20022,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-10-24",
+          "psa": 10,
+          "usd": 250,
+          "twd": 8129,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 250,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -18336,6 +20111,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-10-31",
+          "psa": 10,
+          "usd": 150,
+          "twd": 4873,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 150,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.484,
+          "fxDate": "2026-10-31",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -18365,6 +20155,21 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 9,
+          "usd": 121.38,
+          "twd": 3995,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 121.38,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     },
@@ -18394,6 +20199,63 @@
           "fxRate": 32.942,
           "fxDate": "2026-11-19",
           "rateBasis": "Existing price_history.csv USD/TWD rate for 2026-11-19"
+        },
+        {
+          "date": "2026-11-24",
+          "psa": 8,
+          "usd": 51,
+          "twd": 1679,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 51,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.914,
+          "fxDate": "2026-11-24",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-30",
+          "psa": "RAW",
+          "usd": 9.99,
+          "twd": 324,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 9.99,
+          "saleType": "Auction",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.48,
+          "fxDate": "2026-10-30",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
+        }
+      ]
+    },
+    "pokedex": {
+      "cardNo": 87,
+      "pokedexNo": null,
+      "zh": "寶可夢圖鑑",
+      "en": "Pokedex",
+      "dex": null,
+      "icon": "images/087.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-31",
+          "psa": 8,
+          "usd": 49.99,
+          "twd": 1624,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 49.99,
+          "saleType": "Buy It Now",
+          "origin": "manual_ebay_search",
+          "fxRate": 32.484,
+          "fxDate": "2026-10-31",
+          "rateBasis": "Frankfurter blended historical reference rate, USD/TWD"
         }
       ]
     }
