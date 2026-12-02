@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T03:26:15.438Z",
-  "recordCount": 1102,
+  "generatedAt": "2026-12-02T01:30:01.000Z",
+  "recordCount": 1140,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -1080,6 +1080,23 @@
           "listed": 234,
           "saleType": "Auction",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-11-08",
+          "psa": "RAW",
+          "usd": 120.5,
+          "twd": 3960,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 120.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 14,
+          "currency": "USD",
+          "fxRate": 32.864,
+          "fxDate": "2026-11-08",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-10-25",
@@ -3118,6 +3135,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-11-30",
+          "psa": 10,
+          "usd": 26840,
+          "twd": 884405,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "",
+          "listed": 26840,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 35,
+          "currency": "USD",
+          "fxRate": 32.951,
+          "fxDate": "2026-11-30",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-12",
           "psa": 9,
           "usd": 3056,
@@ -3810,6 +3844,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-11-30",
+          "psa": 9,
+          "usd": 3052.44,
+          "twd": 100581,
+          "company": "PSA",
+          "source": "Goldin",
+          "url": "",
+          "listed": 3052.44,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 61,
+          "currency": "USD",
+          "fxRate": 32.951,
+          "fxDate": "2026-11-30",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-28",
           "psa": 8.5,
           "usd": 2450,
@@ -4323,6 +4374,23 @@
           "origin": "user_provided"
         },
         {
+          "date": "2026-10-23",
+          "psa": "RAW",
+          "usd": 85,
+          "twd": 2764,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 139.99,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.512,
+          "fxDate": "2026-10-23",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-22",
           "psa": "RAW",
           "usd": 139.99,
@@ -4550,6 +4618,23 @@
           "listed": 650,
           "saleType": "Best Offer",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-10-31",
+          "psa": "RAW",
+          "usd": 399.99,
+          "twd": 12993,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 399.99,
+          "saleType": "Fixed Price",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.484,
+          "fxDate": "2026-10-31",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-10-22",
@@ -8784,6 +8869,23 @@
           "conversionNote": "USD estimated from screenshot's approximate HKD 6,890.95 using HKD/USD 7.8; TWD uses project rate 32.3"
         },
         {
+          "date": "2026-11-05",
+          "psa": 8,
+          "usd": 830.4,
+          "twd": 27289,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 830.4,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 26,
+          "currency": "USD",
+          "fxRate": 32.863,
+          "fxDate": "2026-11-05",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-21",
           "psa": 6.5,
           "usd": 399,
@@ -10323,6 +10425,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-11-02",
+          "psa": 8,
+          "usd": 346.48,
+          "twd": 11262,
+          "company": "CGC",
+          "source": "Goldin",
+          "url": "",
+          "listed": 346.48,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 39,
+          "currency": "USD",
+          "fxRate": 32.505,
+          "fxDate": "2026-11-02",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-11-01",
           "psa": 8,
           "usd": 346,
@@ -10872,6 +10991,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-10-29",
+          "psa": "RAW",
+          "usd": 120,
+          "twd": 3893,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 149.99,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.44,
+          "fxDate": "2026-10-29",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-26",
           "psa": 9,
           "usd": 186,
@@ -11225,6 +11361,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-11-30",
+          "psa": 8,
+          "usd": 850,
+          "twd": 28008,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 900,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.951,
+          "fxDate": "2026-11-30",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-10-22",
           "psa": 6.5,
@@ -11634,6 +11787,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-12-01",
+          "psa": 8,
+          "usd": 166.25,
+          "twd": 5471,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 166.25,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 16,
+          "currency": "USD",
+          "fxRate": 32.908,
+          "fxDate": "2026-12-01",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-11-23",
           "psa": 9,
           "usd": 260.45,
@@ -11644,6 +11814,23 @@
           "listed": 260.45,
           "saleType": "Auction",
           "origin": "user_screenshot"
+        },
+        {
+          "date": "2026-11-16",
+          "psa": 9.5,
+          "usd": 113.46,
+          "twd": 3737,
+          "company": "CGC",
+          "source": "Goldin",
+          "url": "",
+          "listed": 113.46,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 9,
+          "currency": "USD",
+          "fxRate": 32.935,
+          "fxDate": "2026-11-16",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
           "date": "2026-11-15",
@@ -13329,6 +13516,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-12-01",
+          "psa": 9,
+          "usd": 200,
+          "twd": 6582,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 500,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.908,
+          "fxDate": "2026-12-01",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-12",
           "psa": 9,
           "usd": 90,
@@ -13449,6 +13653,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-12-01",
+          "psa": 8,
+          "usd": 180,
+          "twd": 5923,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 500,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.908,
+          "fxDate": "2026-12-01",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-04",
           "psa": 8,
           "usd": 156.73,
@@ -13492,6 +13713,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-12-01",
+          "psa": 9,
+          "usd": 160,
+          "twd": 5265,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 500,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.908,
+          "fxDate": "2026-12-01",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-11-18",
           "psa": 10,
@@ -13751,7 +13989,25 @@
       "dex": 39,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-12-01",
+          "psa": 9,
+          "usd": 241.15,
+          "twd": 7936,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 241.15,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 9,
+          "currency": "USD",
+          "fxRate": 32.908,
+          "fxDate": "2026-12-01",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
     },
     "raticate": {
       "cardNo": 40,
@@ -13843,6 +14099,23 @@
           "itemId": "6712482",
           "sourceId": "FTCS-6712482",
           "title": "2000 Pokemon Chinese Base Set 1st Edition Abra #43 CGC 10 GEM MINT",
+          "bids": 13,
+          "currency": "USD",
+          "fxRate": 32.507,
+          "fxDate": "2026-10-26",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-26",
+          "psa": 10,
+          "usd": 72,
+          "twd": 2341,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 72,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
           "bids": 13,
           "currency": "USD",
           "fxRate": 32.507,
@@ -14009,6 +14282,23 @@
           "currency": "USD",
           "fxRate": 32.925,
           "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-16",
+          "psa": "RAW",
+          "usd": 4.26,
+          "twd": 140,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 4.26,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 2,
+          "currency": "USD",
+          "fxRate": 32.935,
+          "fxDate": "2026-11-16",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
@@ -14293,6 +14583,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-10-30",
+          "psa": "RAW",
+          "usd": 39.99,
+          "twd": 1299,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 39.99,
+          "saleType": "Fixed Price",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.48,
+          "fxDate": "2026-10-30",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-10-03",
           "psa": 9,
           "usd": 20.5,
@@ -14455,7 +14762,42 @@
       "dex": 60,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-11-08",
+          "psa": "RAW",
+          "usd": 16.3,
+          "twd": 536,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 16.3,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 4,
+          "currency": "USD",
+          "fxRate": 32.864,
+          "fxDate": "2026-11-08",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-31",
+          "psa": "RAW",
+          "usd": 14.99,
+          "twd": 487,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 14.99,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 1,
+          "currency": "USD",
+          "fxRate": 32.484,
+          "fxDate": "2026-10-31",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
     },
     "rattata": {
       "cardNo": 61,
@@ -14564,7 +14906,25 @@
       "dex": 65,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-11-16",
+          "psa": "RAW",
+          "usd": 4,
+          "twd": 132,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 4,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 1,
+          "currency": "USD",
+          "fxRate": 32.935,
+          "fxDate": "2026-11-16",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
     },
     "tangela": {
       "cardNo": 66,
@@ -14650,6 +15010,40 @@
           "fxRate": 32.925,
           "fxDate": "2026-11-18",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-08",
+          "psa": "RAW",
+          "usd": 5.5,
+          "twd": 181,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 5.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 2,
+          "currency": "USD",
+          "fxRate": 32.864,
+          "fxDate": "2026-11-08",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-22",
+          "psa": "RAW",
+          "usd": 10.77,
+          "twd": 349,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 10.77,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 2,
+          "currency": "USD",
+          "fxRate": 32.436,
+          "fxDate": "2026-10-22",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         }
       ]
     },
@@ -14662,7 +15056,25 @@
       "dex": 68,
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
-      "records": []
+      "records": [
+        {
+          "date": "2026-10-22",
+          "psa": "RAW",
+          "usd": 51,
+          "twd": 1654,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 51,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 10,
+          "currency": "USD",
+          "fxRate": 32.436,
+          "fxDate": "2026-10-22",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
     },
     "weedle": {
       "cardNo": 69,
@@ -14693,6 +15105,23 @@
           "currency": "USD",
           "fxRate": 32.925,
           "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-10-22",
+          "psa": "RAW",
+          "usd": 31,
+          "twd": 1006,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 31,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 12,
+          "currency": "USD",
+          "fxRate": 32.436,
+          "fxDate": "2026-10-22",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         },
         {
@@ -14735,6 +15164,337 @@
           "currency": "USD",
           "fxRate": 31.895,
           "fxDate": "2026-10-03",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "double_colorless_energy": {
+      "zh": "2個無色能量",
+      "en": "Double Colorless Energy",
+      "dex": 96,
+      "icon": "images/096.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-12-01",
+          "psa": 9,
+          "usd": 180,
+          "twd": 5923,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 500,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.908,
+          "fxDate": "2026-12-01",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 103.5,
+          "twd": 3408,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 103.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 17,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-11-16",
+          "psa": 8,
+          "usd": 45,
+          "twd": 1482,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 50,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 32.935,
+          "fxDate": "2026-11-16",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "fighting_energy": {
+      "zh": "格鬥能量",
+      "en": "Fighting Energy",
+      "dex": 97,
+      "icon": "images/097.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 40,
+          "twd": 1317,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 40,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 10,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "item_finder": {
+      "zh": "探寶器",
+      "en": "Item Finder",
+      "dex": 74,
+      "icon": "images/074.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 112.5,
+          "twd": 3704,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 112.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 8,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "gust_of_wind": {
+      "zh": "陣風",
+      "en": "Gust of Wind",
+      "dex": 93,
+      "icon": "images/093.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-18",
+          "psa": 10,
+          "usd": 103.5,
+          "twd": 3408,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 103.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 5,
+          "currency": "USD",
+          "fxRate": 32.925,
+          "fxDate": "2026-11-18",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "psychic_energy": {
+      "zh": "超能力能量",
+      "en": "Psychic Energy",
+      "dex": 101,
+      "icon": "images/101.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-08",
+          "psa": "RAW",
+          "usd": 5,
+          "twd": 164,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 1,
+          "currency": "USD",
+          "fxRate": 32.864,
+          "fxDate": "2026-11-08",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "lightning_energy": {
+      "zh": "雷能量",
+      "en": "Lightning Energy",
+      "dex": 100,
+      "icon": "images/100.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-08",
+          "psa": "RAW",
+          "usd": 7.27,
+          "twd": 239,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 7.27,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 2,
+          "currency": "USD",
+          "fxRate": 32.864,
+          "fxDate": "2026-11-08",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "grass_energy": {
+      "zh": "草能量",
+      "en": "Grass Energy",
+      "dex": 99,
+      "icon": "images/099.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-08",
+          "psa": "RAW",
+          "usd": 6.27,
+          "twd": 206,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 6.27,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 2,
+          "currency": "USD",
+          "fxRate": 32.864,
+          "fxDate": "2026-11-08",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "bill": {
+      "zh": "正輝",
+      "en": "Bill",
+      "dex": 91,
+      "icon": "images/091.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-08",
+          "psa": "RAW",
+          "usd": 10.5,
+          "twd": 345,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 10.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 2,
+          "currency": "USD",
+          "fxRate": 32.864,
+          "fxDate": "2026-11-08",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "pluspower": {
+      "zh": "力量增強",
+      "en": "PlusPower",
+      "dex": 84,
+      "icon": "images/084.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-08",
+          "psa": "RAW",
+          "usd": 26,
+          "twd": 854,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 26,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 10,
+          "currency": "USD",
+          "fxRate": 32.864,
+          "fxDate": "2026-11-08",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "full_heal": {
+      "zh": "萬能醫療器",
+      "en": "Full Heal",
+      "dex": 82,
+      "icon": "images/082.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-11-08",
+          "psa": "RAW",
+          "usd": 5,
+          "twd": 164,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 1,
+          "currency": "USD",
+          "fxRate": 32.864,
+          "fxDate": "2026-11-08",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        }
+      ]
+    },
+    "devolution_spray": {
+      "zh": "退化噴霧器",
+      "en": "Devolution Spray",
+      "dex": 72,
+      "icon": "images/072.jpg",
+      "accent": "#c9a227",
+      "glow": "rgba(201,162,39,0.12)",
+      "records": [
+        {
+          "date": "2026-10-24",
+          "psa": "RAW",
+          "usd": 162.5,
+          "twd": 5284,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 162.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 12,
+          "currency": "USD",
+          "fxRate": 32.517,
+          "fxDate": "2026-10-24",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
         }
       ]
