@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-08T09:35:44.000Z",
-  "recordCount": 1439,
+  "recordCount": 1438,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -8570,18 +8570,6 @@
           "fxRate": 32.5,
           "fxDate": "2026-11-02",
           "rateBasis": "Frankfurter blended reference rate, USD/TWD"
-        },
-        {
-          "date": "2026-11-01",
-          "psa": 9,
-          "usd": 6100,
-          "twd": 197030,
-          "company": "PSA",
-          "source": "Goldin",
-          "url": "",
-          "listed": 6100,
-          "saleType": "Auction",
-          "origin": "user_screenshot"
         },
         {
           "date": "2026-10-26",
