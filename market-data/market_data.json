@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T13:16:26.993Z",
-  "recordCount": 1449,
+  "generatedAt": "2026-12-10T04:06:25.000Z",
+  "recordCount": 1456,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -91,6 +91,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-12-07",
+          "psa": 8,
+          "usd": 282,
+          "twd": 9308,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 300,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 33.007,
+          "fxDate": "2026-12-07",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-11-19",
           "psa": 9,
@@ -220,6 +237,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-12-07",
+          "psa": 8,
+          "usd": 193,
+          "twd": 6360,
+          "company": "CGC",
+          "source": "eBay",
+          "url": "",
+          "listed": 200,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 33.007,
+          "fxDate": "2026-12-07",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-11-19",
           "psa": 10,
@@ -4493,6 +4527,23 @@
       "records": [
         {
           "date": "2026-12-07",
+          "psa": "RAW",
+          "usd": 159,
+          "twd": 5248,
+          "company": "RAW",
+          "source": "eBay",
+          "url": "",
+          "listed": 159,
+          "saleType": "Best Offer Accepted",
+          "origin": "user_screenshot",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 33.007,
+          "fxDate": "2026-12-07",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
+          "date": "2026-12-07",
           "psa": 8,
           "usd": 100,
           "twd": 3301,
@@ -5890,6 +5941,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-12-09",
+          "psa": 7,
+          "usd": 256,
+          "twd": 8452,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 256,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 11,
+          "currency": "USD",
+          "fxRate": 33.016,
+          "fxDate": "2026-12-09",
+          "rateBasis": "TAIFEX daily USD/TWD rate"
+        },
         {
           "date": "2026-10-21",
           "psa": 7,
@@ -7487,6 +7555,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-12-09",
+          "psa": 7,
+          "usd": 530,
+          "twd": 17498,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 530,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 36,
+          "currency": "USD",
+          "fxRate": 33.016,
+          "fxDate": "2026-12-09",
+          "rateBasis": "TAIFEX daily USD/TWD rate"
+        },
+        {
           "date": "2026-11-10",
           "psa": 7,
           "usd": 650,
@@ -8559,6 +8644,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-12-09",
+          "psa": 7,
+          "usd": 350,
+          "twd": 11556,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 350,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 19,
+          "currency": "USD",
+          "fxRate": 33.016,
+          "fxDate": "2026-12-09",
+          "rateBasis": "TAIFEX daily USD/TWD rate"
+        },
         {
           "date": "2026-11-09",
           "psa": 8,
@@ -10089,6 +10191,23 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-12-09",
+          "psa": 7,
+          "usd": 293.88,
+          "twd": 9703,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 293.88,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 19,
+          "currency": "USD",
+          "fxRate": 33.016,
+          "fxDate": "2026-12-09",
+          "rateBasis": "TAIFEX daily USD/TWD rate"
+        },
+        {
           "date": "2026-10-12",
           "psa": 8,
           "usd": 516,
@@ -10736,6 +10855,23 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-12-09",
+          "psa": 6,
+          "usd": 135.5,
+          "twd": 4474,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "",
+          "listed": 135.5,
+          "saleType": "Auction",
+          "origin": "user_screenshot",
+          "bids": 16,
+          "currency": "USD",
+          "fxRate": 33.016,
+          "fxDate": "2026-12-09",
+          "rateBasis": "TAIFEX daily USD/TWD rate"
+        },
         {
           "date": "2026-11-02",
           "psa": 8,
@@ -12240,27 +12376,6 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
-        {
-          "date": "2026-12-07",
-          "psa": 8,
-          "usd": 350,
-          "twd": 11552,
-          "company": "PSA",
-          "source": "eBay",
-          "url": "https://www.ebay.com/itm/257889542487",
-          "listed": 350,
-          "saleType": "Fixed Price",
-          "origin": "apify_130point",
-          "marketplace": "ebay",
-          "itemId": "257889542487",
-          "sourceId": "EBAY-v1|257889542487|0",
-          "title": "PSA 8 NM-MT Lot Bulbasaur Charmander Squirtle 1st Edition Chinese 2000 Base Set",
-          "bids": null,
-          "currency": "USD",
-          "fxRate": 33.007,
-          "fxDate": "2026-12-07",
-          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
-        },
         {
           "date": "2026-12-01",
           "psa": 8,
