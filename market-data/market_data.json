@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T04:06:25.000Z",
-  "recordCount": 1456,
+  "generatedAt": "2026-12-11T18:15:19.515Z",
+  "recordCount": 1462,
   "cards": {
     "beedrill": {
       "zh": "大針蜂",
@@ -5942,6 +5942,27 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-12-10",
+          "psa": 7,
+          "usd": 256,
+          "twd": 8457,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/800985988575",
+          "listed": 256,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "800985988575",
+          "sourceId": "EBAY-v1|800985988575|0",
+          "title": "2000 Pokemon Chinese Magneton Holo, 1st Edition #9 PSA 7",
+          "bids": 11,
+          "currency": "USD",
+          "fxRate": 33.036,
+          "fxDate": "2026-12-10",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-12-09",
           "psa": 7,
           "usd": 256,
@@ -7555,6 +7576,27 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-12-10",
+          "psa": 7,
+          "usd": 530,
+          "twd": 17509,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/800985988579",
+          "listed": 530,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "800985988579",
+          "sourceId": "EBAY-v1|800985988579|0",
+          "title": "2000 Pokemon Chinese Alakazam-Holo 1st Edition, Holo #1 PSA 7",
+          "bids": 36,
+          "currency": "USD",
+          "fxRate": 33.036,
+          "fxDate": "2026-12-10",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-12-09",
           "psa": 7,
           "usd": 530,
@@ -8644,6 +8686,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-12-10",
+          "psa": 7,
+          "usd": 350,
+          "twd": 11563,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/800985988577",
+          "listed": 350,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "800985988577",
+          "sourceId": "EBAY-v1|800985988577|0",
+          "title": "2000 Pokemon Chinese Chansey-Holo 1st Edition, Holo #3 PSA 7",
+          "bids": 19,
+          "currency": "USD",
+          "fxRate": 33.036,
+          "fxDate": "2026-12-10",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-12-09",
           "psa": 7,
@@ -10191,6 +10254,27 @@
       "glow": "rgba(201,162,39,0.12)",
       "records": [
         {
+          "date": "2026-12-10",
+          "psa": 7,
+          "usd": 293.88,
+          "twd": 9709,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/800985988576",
+          "listed": 293.88,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "800985988576",
+          "sourceId": "EBAY-v1|800985988576|0",
+          "title": "2000 Pokemon Chinese Clefairy Holo, 1st Edition #5 PSA 7",
+          "bids": 19,
+          "currency": "USD",
+          "fxRate": 33.036,
+          "fxDate": "2026-12-10",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
+        {
           "date": "2026-12-09",
           "psa": 7,
           "usd": 293.88,
@@ -10855,6 +10939,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-12-10",
+          "psa": 6,
+          "usd": 135.5,
+          "twd": 4476,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/800985988574",
+          "listed": 135.5,
+          "saleType": "Auction",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "800985988574",
+          "sourceId": "EBAY-v1|800985988574|0",
+          "title": "2000 Pokemon Chinese Poliwrath Holo, 1st Edition #13 PSA 6",
+          "bids": 16,
+          "currency": "USD",
+          "fxRate": 33.036,
+          "fxDate": "2026-12-10",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-12-09",
           "psa": 6,
@@ -12376,6 +12481,27 @@
       "accent": "#c9a227",
       "glow": "rgba(201,162,39,0.12)",
       "records": [
+        {
+          "date": "2026-12-07",
+          "psa": 8,
+          "usd": 350,
+          "twd": 11551,
+          "company": "PSA",
+          "source": "eBay",
+          "url": "https://www.ebay.com/itm/257889542487",
+          "listed": 350,
+          "saleType": "Fixed Price",
+          "origin": "apify_130point",
+          "marketplace": "ebay",
+          "itemId": "257889542487",
+          "sourceId": "EBAY-v1|257889542487|0",
+          "title": "PSA 8 NM-MT Lot Bulbasaur Charmander Squirtle 1st Edition Chinese 2000 Base Set",
+          "bids": null,
+          "currency": "USD",
+          "fxRate": 33.002,
+          "fxDate": "2026-12-07",
+          "rateBasis": "Frankfurter blended reference rate, USD/TWD"
+        },
         {
           "date": "2026-12-01",
           "psa": 8,
@@ -21334,16 +21460,16 @@
     }
   },
   "apifySync": {
-    "lastSuccessfulAt": "2026-12-08T13:16:26.993Z",
-    "runId": "5gdxSm6ae9PdeUWyT",
+    "lastSuccessfulAt": "2026-12-11T18:15:19.515Z",
+    "runId": "2lb45mD45KWOSBzOU",
     "query": "CHINESE 2000 1ST",
     "received": 200,
-    "inserted": 11,
+    "inserted": 6,
     "skipped": {
-      "duplicate": 87,
+      "unparsed_grade": 93,
+      "duplicate": 95,
       "unmatched_card": 5,
-      "unparsed_grade": 95,
-      "non_usd": 2
+      "non_usd": 1
     }
   }
 }
